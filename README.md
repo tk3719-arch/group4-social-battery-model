@@ -12,6 +12,9 @@ The Flask app, database schema and seed script stay in that repo.
 | `data/daily_fatigue.csv` | One row per person per day, with the outcome `fatigue_score` (1 = fully charged, 10 = drained) |
 | `analysis/fatigue_model.py` | Group model v1: should the app tell this user to recharge? |
 | `analysis/regressions.py` | Earlier exploration: every combination of covariates, ranked by R² |
+| `model/fatigue_v1.py`, `model/nudge_rule.py` | The fitted model and decision rule as plain Python, copied into the app (no fitting code) |
+| `model/INTEGRATION.md` | Instructions for adding those two files to the app |
+| `analysis/check_model_files.py` | Checks the two model files against the statsmodels fit on every logged day |
 | `analysis/*.md, *.csv, *.json, *.png` | Outputs written by the two scripts (plus `regression_report.md`, written by hand) |
 
 The data is 8 person-days, self-logged by the four team members on 14–19 October 2026.
@@ -35,6 +38,7 @@ python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 python analysis/fatigue_model.py   # v1 report, results, data file and charts
 python analysis/regressions.py     # all-subsets regressions
+python analysis/check_model_files.py  # model/ files match the fit (8/8)
 ```
 
 `fatigue_model.py` writes `analysis/fatigue_model_report.md` (every number),
