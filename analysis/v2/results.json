@@ -1,0 +1,184 @@
+{
+  "source": "social-battery-data-v2\\sb-data-v2\\daily_log.csv",
+  "source_sha256": "e8124a77a3167e6dabb4e5bedae4b7b3e71194d60cf03b54726f1affd961ce44",
+  "synthetic_data": true,
+  "split": {
+    "method": "user-held-out",
+    "random_state": 42,
+    "train_users": [
+      "U01",
+      "U03",
+      "U04",
+      "U05",
+      "U07",
+      "U08",
+      "U10"
+    ],
+    "test_users": [
+      "U02",
+      "U06",
+      "U09"
+    ],
+    "train_rows": 294,
+    "test_rows": 126,
+    "train_fraction": 0.7,
+    "test_fraction": 0.3
+  },
+  "tree_features": [
+    "v1_prediction",
+    "interaction_count",
+    "social_day_share",
+    "academic_day_share",
+    "work_day_share",
+    "weekend_indicator",
+    "sleep_hours",
+    "caffeine_mg",
+    "exercise",
+    "stress_1to5",
+    "downtime",
+    "high_screen_time",
+    "long_commute"
+  ],
+  "selection": {
+    "method": "5-fold GroupKFold on training users",
+    "selected": {
+      "max_depth": 5,
+      "min_samples_leaf": 5,
+      "cv_mae": 1.8521570777883973
+    },
+    "candidates": [
+      {
+        "max_depth": 1,
+        "min_samples_leaf": 5,
+        "cv_mae": 2.529386769657344
+      },
+      {
+        "max_depth": 1,
+        "min_samples_leaf": 10,
+        "cv_mae": 2.529386769657344
+      },
+      {
+        "max_depth": 1,
+        "min_samples_leaf": 20,
+        "cv_mae": 2.5289678245629776
+      },
+      {
+        "max_depth": 1,
+        "min_samples_leaf": 30,
+        "cv_mae": 2.406729823621524
+      },
+      {
+        "max_depth": 2,
+        "min_samples_leaf": 5,
+        "cv_mae": 2.3297577993814436
+      },
+      {
+        "max_depth": 2,
+        "min_samples_leaf": 10,
+        "cv_mae": 2.4446017881453512
+      },
+      {
+        "max_depth": 2,
+        "min_samples_leaf": 20,
+        "cv_mae": 2.441298216915192
+      },
+      {
+        "max_depth": 2,
+        "min_samples_leaf": 30,
+        "cv_mae": 2.303693468798273
+      },
+      {
+        "max_depth": 3,
+        "min_samples_leaf": 5,
+        "cv_mae": 2.0924787820618738
+      },
+      {
+        "max_depth": 3,
+        "min_samples_leaf": 10,
+        "cv_mae": 2.3231980320340684
+      },
+      {
+        "max_depth": 3,
+        "min_samples_leaf": 20,
+        "cv_mae": 2.416367102289203
+      },
+      {
+        "max_depth": 3,
+        "min_samples_leaf": 30,
+        "cv_mae": 2.1985737228775135
+      },
+      {
+        "max_depth": 4,
+        "min_samples_leaf": 5,
+        "cv_mae": 1.984488788099534
+      },
+      {
+        "max_depth": 4,
+        "min_samples_leaf": 10,
+        "cv_mae": 2.2739021229025744
+      },
+      {
+        "max_depth": 4,
+        "min_samples_leaf": 20,
+        "cv_mae": 2.3244301412845982
+      },
+      {
+        "max_depth": 4,
+        "min_samples_leaf": 30,
+        "cv_mae": 2.1096222718660202
+      },
+      {
+        "max_depth": 5,
+        "min_samples_leaf": 5,
+        "cv_mae": 1.8521570777883973
+      },
+      {
+        "max_depth": 5,
+        "min_samples_leaf": 10,
+        "cv_mae": 2.1629456590493286
+      },
+      {
+        "max_depth": 5,
+        "min_samples_leaf": 20,
+        "cv_mae": 2.2289701178008907
+      },
+      {
+        "max_depth": 5,
+        "min_samples_leaf": 30,
+        "cv_mae": 2.1096222718660202
+      }
+    ]
+  },
+  "test": {
+    "v1_regression": {
+      "mae": 3.4438747115786112,
+      "rmse": 4.06729211059147,
+      "r2": -1.3743764377470513,
+      "nudge_accuracy": 0.5,
+      "nudge_precision": 0.37623762376237624,
+      "nudge_recall": 1.0,
+      "nudge_f1": 0.5467625899280576,
+      "confusion_matrix_tn_fp_fn_tp": [
+        25,
+        63,
+        0,
+        38
+      ]
+    },
+    "v1_plus_tree": {
+      "mae": 1.971863534932063,
+      "rmse": 2.5351900872824857,
+      "r2": 0.07751375031702912,
+      "nudge_accuracy": 0.7222222222222222,
+      "nudge_precision": 0.5348837209302325,
+      "nudge_recall": 0.6052631578947368,
+      "nudge_f1": 0.5679012345679012,
+      "confusion_matrix_tn_fp_fn_tp": [
+        68,
+        20,
+        15,
+        23
+      ]
+    }
+  }
+}

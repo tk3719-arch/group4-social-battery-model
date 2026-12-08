@@ -19,6 +19,28 @@ The Flask app, database schema and seed script stay in that repo.
 
 The data is 8 person-days, self-logged by the four team members on 14–19 October 2026.
 
+## Synthetic v2 experiment
+
+`python -m analysis.fatigue_v2` trains a decision tree on the difference between
+the existing fixed v1 regression prediction and `fatigue_score`. It uses the
+v2 `daily_log.csv` user-days, including sleep, caffeine, exercise, stress,
+downtime, screen time, and commute inputs. The v1 coefficients stay fixed.
+
+The split is **70% training / 30% test** by complete simulated user: seven
+users (294 days) for training and three users (126 days) for the untouched
+test set. Tree depth and minimum leaf size are chosen by grouped cross
+validation inside the training set. `analysis/v2/results.json` has the exact
+split, settings, and held-out metrics; `analysis/v2/test_predictions.csv` has
+the 126 test predictions. The fitted tree is saved as
+`model/fatigue_v2_tree.json`; `model/fatigue_v2.py` evaluates it without a
+scikit-learn dependency in the app. Call its `predict_fatigue(features)` with
+the five v1 inputs plus `sleep_hours`, `caffeine_mg`, `exercise`,
+`stress_1to5`, `downtime`, `high_screen_time`, and `long_commute`, then pass
+the score to `model.nudge_rule.decide`.
+
+The v2 data is **synthetic**, generated from known rules. These results show
+performance on simulated unseen users, not real-world predictive validity.
+
 ## Group model v1
 
 `analysis/fatigue_model.py` fits v1: M5 from the team spreadsheet, a linear

@@ -1,0 +1,2354 @@
+interaction_id,user_id,date,type,category,duration_min
+1,U01,2026-10-12,Class discussion,academic,30
+2,U01,2026-10-12,Friend,social,25
+3,U01,2026-10-12,Class discussion,academic,40
+4,U01,2026-10-12,Lecture,academic,45
+5,U01,2026-10-12,Lecture,academic,100
+6,U01,2026-10-12,Friend,social,85
+7,U01,2026-10-12,Lecture,academic,85
+8,U01,2026-10-13,Class discussion,academic,10
+9,U01,2026-10-13,Class discussion,academic,35
+10,U01,2026-10-13,Friend,social,50
+11,U01,2026-10-13,Class discussion,academic,15
+12,U01,2026-10-13,Lecture,academic,140
+13,U01,2026-10-13,Class discussion,academic,15
+14,U01,2026-10-13,Teacher / office hours,academic,30
+15,U01,2026-10-13,Study group,academic,55
+16,U01,2026-10-14,Group Work,academic,35
+17,U01,2026-10-14,Lecture,academic,45
+18,U01,2026-10-14,Friend,social,40
+19,U01,2026-10-14,Family,social,165
+20,U01,2026-10-14,Teacher / office hours,academic,10
+21,U01,2026-10-14,Study group,academic,65
+22,U01,2026-10-15,Class discussion,academic,15
+23,U01,2026-10-15,Group Work,academic,30
+24,U01,2026-10-15,Family,social,40
+25,U01,2026-10-15,Friend,social,35
+26,U01,2026-10-15,Friend,social,45
+27,U01,2026-10-15,Class discussion,academic,25
+28,U01,2026-10-15,Class discussion,academic,20
+29,U01,2026-10-16,Friend,social,60
+30,U01,2026-10-16,Friend,social,35
+31,U01,2026-10-17,Friend,social,15
+32,U01,2026-10-18,Friend,social,45
+33,U01,2026-10-18,Date,social,170
+34,U01,2026-10-18,Friend,social,20
+35,U01,2026-10-18,Party / group hangout,social,145
+36,U01,2026-10-19,Group Work,academic,35
+37,U01,2026-10-19,Lecture,academic,25
+38,U01,2026-10-19,Class discussion,academic,25
+39,U01,2026-10-19,Lecture,academic,30
+40,U01,2026-10-19,Family,social,105
+41,U01,2026-10-19,Networking / interview,work,50
+42,U01,2026-10-20,Study group,academic,170
+43,U01,2026-10-20,Lecture,academic,100
+44,U01,2026-10-20,Lecture,academic,120
+45,U01,2026-10-20,Study group,academic,120
+46,U01,2026-10-20,Friend,social,35
+47,U01,2026-10-20,Friend,social,40
+48,U01,2026-10-20,Lecture,academic,190
+49,U01,2026-10-20,Teacher / office hours,academic,35
+50,U01,2026-10-21,Class discussion,academic,75
+51,U01,2026-10-21,Family,social,60
+52,U01,2026-10-21,Group Work,academic,40
+53,U01,2026-10-21,Class discussion,academic,30
+54,U01,2026-10-21,Lecture,academic,60
+55,U01,2026-10-21,Lecture,academic,65
+56,U01,2026-10-22,Study group,academic,95
+57,U01,2026-10-22,Friend,social,35
+58,U01,2026-10-22,Group Work,academic,75
+59,U01,2026-10-22,Family,social,60
+60,U01,2026-10-22,Class discussion,academic,40
+61,U01,2026-10-22,Teacher / office hours,academic,10
+62,U01,2026-10-22,Teacher / office hours,academic,10
+63,U01,2026-10-22,Group Work,academic,255
+64,U01,2026-10-23,Lecture,academic,40
+65,U01,2026-10-23,Class discussion,academic,15
+66,U01,2026-10-23,Lecture,academic,50
+67,U01,2026-10-23,Class discussion,academic,20
+68,U01,2026-10-23,Party / group hangout,social,145
+69,U01,2026-10-23,Family,social,40
+70,U01,2026-10-23,Group Work,academic,60
+71,U01,2026-10-24,Party / group hangout,social,155
+72,U01,2026-10-24,Date,social,70
+73,U01,2026-10-24,Date,social,50
+74,U01,2026-10-25,Friend,social,85
+75,U01,2026-10-25,Friend,social,40
+76,U01,2026-10-25,Family,social,60
+77,U01,2026-10-25,Study group,academic,90
+78,U01,2026-10-25,Study group,academic,75
+79,U01,2026-10-25,Family,social,35
+80,U01,2026-10-25,Friend,social,30
+81,U01,2026-10-25,Friend,social,25
+82,U01,2026-10-25,Family,social,35
+83,U01,2026-10-26,Networking / interview,work,20
+84,U01,2026-10-26,Class discussion,academic,25
+85,U01,2026-10-26,Party / group hangout,social,140
+86,U01,2026-10-26,Group Work,academic,70
+87,U01,2026-10-27,Class discussion,academic,40
+88,U01,2026-10-27,Family,social,75
+89,U01,2026-10-27,Study group,academic,95
+90,U01,2026-10-27,Class discussion,academic,20
+91,U01,2026-10-27,Family,social,35
+92,U01,2026-10-27,Group Work,academic,40
+93,U01,2026-10-27,Class discussion,academic,10
+94,U01,2026-10-28,Lecture,academic,50
+95,U01,2026-10-28,Party / group hangout,social,225
+96,U01,2026-10-28,Friend,social,35
+97,U01,2026-10-28,Teacher / office hours,academic,25
+98,U01,2026-10-28,Group Work,academic,35
+99,U01,2026-10-28,Teacher / office hours,academic,20
+100,U01,2026-10-28,Lecture,academic,105
+101,U01,2026-10-28,Study group,academic,90
+102,U01,2026-10-28,Lecture,academic,65
+103,U01,2026-10-28,Teacher / office hours,academic,25
+104,U01,2026-10-29,Class discussion,academic,20
+105,U01,2026-10-29,Class discussion,academic,20
+106,U01,2026-10-29,Family,social,95
+107,U01,2026-10-29,Group Work,academic,30
+108,U01,2026-10-29,Lecture,academic,195
+109,U01,2026-10-30,Class discussion,academic,25
+110,U01,2026-10-30,Group Work,academic,100
+111,U01,2026-10-30,Lecture,academic,60
+112,U01,2026-10-30,Family,social,65
+113,U01,2026-10-30,Lecture,academic,100
+114,U01,2026-10-30,Friend,social,25
+115,U01,2026-10-31,Friend,social,20
+116,U01,2026-10-31,Family,social,45
+117,U01,2026-10-31,Party / group hangout,social,90
+118,U01,2026-11-01,Family,social,45
+119,U01,2026-11-01,Friend,social,40
+120,U01,2026-11-01,Friend,social,15
+121,U01,2026-11-01,Party / group hangout,social,270
+122,U01,2026-11-01,Family,social,60
+123,U01,2026-11-01,Study group,academic,80
+124,U01,2026-11-02,Teacher / office hours,academic,10
+125,U01,2026-11-02,Teacher / office hours,academic,25
+126,U01,2026-11-02,Teacher / office hours,academic,15
+127,U01,2026-11-02,Teacher / office hours,academic,10
+128,U01,2026-11-02,Class discussion,academic,10
+129,U01,2026-11-03,Friend,social,20
+130,U01,2026-11-04,Study group,academic,170
+131,U01,2026-11-04,Group Work,academic,110
+132,U01,2026-11-04,Class discussion,academic,10
+133,U01,2026-11-04,Teacher / office hours,academic,15
+134,U01,2026-11-05,Group Work,academic,40
+135,U01,2026-11-05,Group Work,academic,75
+136,U01,2026-11-05,Teacher / office hours,academic,15
+137,U01,2026-11-05,Lecture,academic,85
+138,U01,2026-11-05,Lecture,academic,45
+139,U01,2026-11-05,Friend,social,20
+140,U01,2026-11-05,Lecture,academic,115
+141,U01,2026-11-05,Friend,social,40
+142,U01,2026-11-06,Group Work,academic,90
+143,U01,2026-11-06,Lecture,academic,30
+144,U01,2026-11-06,Class discussion,academic,10
+145,U01,2026-11-06,Friend,social,10
+146,U01,2026-11-06,Party / group hangout,social,240
+147,U01,2026-11-06,Lecture,academic,75
+148,U01,2026-11-06,Lecture,academic,80
+149,U01,2026-11-07,Date,social,245
+150,U01,2026-11-07,Family,social,15
+151,U01,2026-11-07,Family,social,30
+152,U01,2026-11-07,Date,social,115
+153,U01,2026-11-07,Family,social,80
+154,U01,2026-11-08,Family,social,30
+155,U01,2026-11-09,Teacher / office hours,academic,10
+156,U01,2026-11-09,Group Work,academic,50
+157,U01,2026-11-09,Friend,social,30
+158,U01,2026-11-09,Teacher / office hours,academic,10
+159,U01,2026-11-09,Class discussion,academic,20
+160,U01,2026-11-09,Lecture,academic,100
+161,U01,2026-11-09,Family,social,40
+162,U01,2026-11-09,Friend,social,30
+163,U01,2026-11-09,Class discussion,academic,15
+164,U01,2026-11-09,Friend,social,15
+165,U01,2026-11-09,Lecture,academic,65
+166,U01,2026-11-09,Lecture,academic,85
+167,U01,2026-11-09,Class discussion,academic,25
+168,U01,2026-11-10,Lecture,academic,75
+169,U01,2026-11-10,Study group,academic,90
+170,U01,2026-11-10,Group Work,academic,75
+171,U01,2026-11-10,Family,social,40
+172,U01,2026-11-11,Lecture,academic,170
+173,U01,2026-11-11,Group Work,academic,45
+174,U01,2026-11-11,Networking / interview,work,65
+175,U01,2026-11-11,Group Work,academic,55
+176,U01,2026-11-12,Teacher / office hours,academic,10
+177,U01,2026-11-12,Friend,social,25
+178,U01,2026-11-12,Study group,academic,225
+179,U01,2026-11-12,Teacher / office hours,academic,20
+180,U01,2026-11-12,Family,social,40
+181,U01,2026-11-13,Class discussion,academic,30
+182,U01,2026-11-13,Study group,academic,45
+183,U01,2026-11-13,Study group,academic,75
+184,U01,2026-11-13,Group Work,academic,35
+185,U01,2026-11-13,Class discussion,academic,45
+186,U01,2026-11-13,Lecture,academic,60
+187,U01,2026-11-13,Teacher / office hours,academic,10
+188,U01,2026-11-14,Friend,social,25
+189,U01,2026-11-14,Friend,social,45
+190,U01,2026-11-14,Friend,social,30
+191,U01,2026-11-14,Friend,social,30
+192,U01,2026-11-15,Friend,social,45
+193,U01,2026-11-15,Friend,social,55
+194,U01,2026-11-15,Friend,social,25
+195,U01,2026-11-15,Friend,social,25
+196,U01,2026-11-15,Family,social,50
+197,U01,2026-11-15,Study group,academic,60
+198,U01,2026-11-16,Family,social,30
+199,U01,2026-11-16,Group Work,academic,70
+200,U01,2026-11-16,Friend,social,30
+201,U01,2026-11-16,Group Work,academic,40
+202,U01,2026-11-16,Friend,social,15
+203,U01,2026-11-16,Friend,social,40
+204,U01,2026-11-16,Family,social,55
+205,U01,2026-11-17,Networking / interview,work,40
+206,U01,2026-11-17,Group Work,academic,180
+207,U01,2026-11-17,Lecture,academic,140
+208,U01,2026-11-17,Teacher / office hours,academic,15
+209,U01,2026-11-17,Friend,social,20
+210,U01,2026-11-17,Teacher / office hours,academic,10
+211,U01,2026-11-18,Class discussion,academic,20
+212,U01,2026-11-18,Friend,social,35
+213,U01,2026-11-18,Lecture,academic,85
+214,U01,2026-11-18,Lecture,academic,190
+215,U01,2026-11-18,Group Work,academic,80
+216,U01,2026-11-19,Lecture,academic,60
+217,U01,2026-11-19,Friend,social,35
+218,U01,2026-11-19,Friend,social,35
+219,U01,2026-11-19,Networking / interview,work,100
+220,U01,2026-11-19,Family,social,50
+221,U01,2026-11-19,Group Work,academic,70
+222,U01,2026-11-19,Lecture,academic,40
+223,U01,2026-11-20,Study group,academic,165
+224,U01,2026-11-20,Group Work,academic,40
+225,U01,2026-11-20,Friend,social,20
+226,U01,2026-11-20,Friend,social,25
+227,U01,2026-11-20,Friend,social,30
+228,U01,2026-11-20,Class discussion,academic,10
+229,U01,2026-11-20,Class discussion,academic,25
+230,U01,2026-11-20,Friend,social,35
+231,U01,2026-11-21,Party / group hangout,social,100
+232,U01,2026-11-21,Family,social,50
+233,U01,2026-11-21,Family,social,20
+234,U01,2026-11-21,Friend,social,30
+235,U01,2026-11-21,Friend,social,25
+236,U01,2026-11-22,Family,social,50
+237,U01,2026-11-22,Friend,social,25
+238,U01,2026-11-22,Family,social,110
+239,U01,2026-11-22,Friend,social,55
+240,U02,2026-10-12,Group Work,academic,70
+241,U02,2026-10-12,Class discussion,academic,20
+242,U02,2026-10-12,Lecture,academic,145
+243,U02,2026-10-12,Family,social,50
+244,U02,2026-10-12,Family,social,40
+245,U02,2026-10-12,Lecture,academic,100
+246,U02,2026-10-13,Group Work,academic,40
+247,U02,2026-10-13,Group Work,academic,40
+248,U02,2026-10-13,Lecture,academic,60
+249,U02,2026-10-13,Teacher / office hours,academic,15
+250,U02,2026-10-13,Friend,social,25
+251,U02,2026-10-13,Group Work,academic,80
+252,U02,2026-10-13,Friend,social,35
+253,U02,2026-10-13,Class discussion,academic,20
+254,U02,2026-10-13,Friend,social,40
+255,U02,2026-10-13,Study group,academic,35
+256,U02,2026-10-13,Group Work,academic,95
+257,U02,2026-10-14,Friend,social,55
+258,U02,2026-10-15,Class discussion,academic,15
+259,U02,2026-10-15,Teacher / office hours,academic,35
+260,U02,2026-10-15,Lecture,academic,70
+261,U02,2026-10-15,Class discussion,academic,25
+262,U02,2026-10-15,Friend,social,65
+263,U02,2026-10-15,Lecture,academic,55
+264,U02,2026-10-16,Family,social,85
+265,U02,2026-10-16,Teacher / office hours,academic,30
+266,U02,2026-10-16,Lecture,academic,55
+267,U02,2026-10-16,Class discussion,academic,30
+268,U02,2026-10-17,Party / group hangout,social,120
+269,U02,2026-10-17,Family,social,25
+270,U02,2026-10-18,Party / group hangout,social,100
+271,U02,2026-10-18,Family,social,30
+272,U02,2026-10-18,Family,social,25
+273,U02,2026-10-18,Friend,social,30
+274,U02,2026-10-18,Friend,social,25
+275,U02,2026-10-18,Friend,social,55
+276,U02,2026-10-19,Group Work,academic,120
+277,U02,2026-10-19,Friend,social,35
+278,U02,2026-10-19,Family,social,65
+279,U02,2026-10-19,Study group,academic,95
+280,U02,2026-10-19,Lecture,academic,25
+281,U02,2026-10-19,Friend,social,65
+282,U02,2026-10-19,Teacher / office hours,academic,15
+283,U02,2026-10-19,Lecture,academic,130
+284,U02,2026-10-19,Group Work,academic,55
+285,U02,2026-10-19,Lecture,academic,50
+286,U02,2026-10-20,Group Work,academic,45
+287,U02,2026-10-20,Friend,social,20
+288,U02,2026-10-20,Friend,social,35
+289,U02,2026-10-20,Study group,academic,70
+290,U02,2026-10-20,Friend,social,75
+291,U02,2026-10-20,Class discussion,academic,25
+292,U02,2026-10-20,Class discussion,academic,20
+293,U02,2026-10-20,Family,social,45
+294,U02,2026-10-20,Party / group hangout,social,165
+295,U02,2026-10-21,Study group,academic,160
+296,U02,2026-10-21,Lecture,academic,155
+297,U02,2026-10-21,Class discussion,academic,25
+298,U02,2026-10-21,Lecture,academic,45
+299,U02,2026-10-21,Class discussion,academic,10
+300,U02,2026-10-22,Lecture,academic,120
+301,U02,2026-10-22,Group Work,academic,25
+302,U02,2026-10-22,Friend,social,45
+303,U02,2026-10-22,Class discussion,academic,30
+304,U02,2026-10-22,Friend,social,15
+305,U02,2026-10-22,Family,social,30
+306,U02,2026-10-22,Family,social,55
+307,U02,2026-10-23,Group Work,academic,180
+308,U02,2026-10-23,Lecture,academic,40
+309,U02,2026-10-23,Class discussion,academic,15
+310,U02,2026-10-23,Friend,social,35
+311,U02,2026-10-23,Friend,social,30
+312,U02,2026-10-24,Family,social,65
+313,U02,2026-10-24,Party / group hangout,social,100
+314,U02,2026-10-24,Study group,academic,65
+315,U02,2026-10-24,Friend,social,30
+316,U02,2026-10-25,Friend,social,70
+317,U02,2026-10-25,Study group,academic,60
+318,U02,2026-10-25,Party / group hangout,social,180
+319,U02,2026-10-26,Class discussion,academic,15
+320,U02,2026-10-26,Networking / interview,work,55
+321,U02,2026-10-26,Family,social,45
+322,U02,2026-10-26,Lecture,academic,70
+323,U02,2026-10-26,Lecture,academic,140
+324,U02,2026-10-27,Lecture,academic,160
+325,U02,2026-10-27,Class discussion,academic,35
+326,U02,2026-10-27,Lecture,academic,80
+327,U02,2026-10-27,Teacher / office hours,academic,10
+328,U02,2026-10-27,Friend,social,50
+329,U02,2026-10-27,Class discussion,academic,35
+330,U02,2026-10-28,Class discussion,academic,30
+331,U02,2026-10-28,Class discussion,academic,35
+332,U02,2026-10-28,Friend,social,35
+333,U02,2026-10-28,Group Work,academic,55
+334,U02,2026-10-28,Lecture,academic,130
+335,U02,2026-10-28,Class discussion,academic,40
+336,U02,2026-10-29,Friend,social,30
+337,U02,2026-10-29,Friend,social,20
+338,U02,2026-10-29,Lecture,academic,110
+339,U02,2026-10-29,Study group,academic,60
+340,U02,2026-10-29,Friend,social,15
+341,U02,2026-10-30,Teacher / office hours,academic,10
+342,U02,2026-10-30,Class discussion,academic,15
+343,U02,2026-10-30,Lecture,academic,130
+344,U02,2026-10-30,Class discussion,academic,15
+345,U02,2026-10-31,Family,social,50
+346,U02,2026-10-31,Party / group hangout,social,220
+347,U02,2026-10-31,Party / group hangout,social,340
+348,U02,2026-11-01,Family,social,110
+349,U02,2026-11-01,Family,social,50
+350,U02,2026-11-01,Family,social,105
+351,U02,2026-11-01,Family,social,25
+352,U02,2026-11-01,Study group,academic,70
+353,U02,2026-11-01,Friend,social,25
+354,U02,2026-11-01,Study group,academic,105
+355,U02,2026-11-02,Networking / interview,work,45
+356,U02,2026-11-02,Party / group hangout,social,255
+357,U02,2026-11-02,Group Work,academic,35
+358,U02,2026-11-02,Study group,academic,60
+359,U02,2026-11-02,Friend,social,50
+360,U02,2026-11-02,Group Work,academic,45
+361,U02,2026-11-03,Group Work,academic,100
+362,U02,2026-11-03,Lecture,academic,120
+363,U02,2026-11-03,Group Work,academic,105
+364,U02,2026-11-03,Family,social,25
+365,U02,2026-11-03,Networking / interview,work,15
+366,U02,2026-11-03,Group Work,academic,65
+367,U02,2026-11-03,Group Work,academic,75
+368,U02,2026-11-04,Class discussion,academic,25
+369,U02,2026-11-04,Class discussion,academic,15
+370,U02,2026-11-04,Class discussion,academic,15
+371,U02,2026-11-04,Friend,social,20
+372,U02,2026-11-05,Study group,academic,105
+373,U02,2026-11-05,Study group,academic,65
+374,U02,2026-11-05,Study group,academic,90
+375,U02,2026-11-05,Group Work,academic,180
+376,U02,2026-11-05,Friend,social,20
+377,U02,2026-11-05,Lecture,academic,90
+378,U02,2026-11-06,Lecture,academic,40
+379,U02,2026-11-06,Lecture,academic,45
+380,U02,2026-11-06,Friend,social,25
+381,U02,2026-11-06,Class discussion,academic,20
+382,U02,2026-11-06,Teacher / office hours,academic,25
+383,U02,2026-11-06,Class discussion,academic,20
+384,U02,2026-11-07,Friend,social,80
+385,U02,2026-11-07,Party / group hangout,social,245
+386,U02,2026-11-07,Party / group hangout,social,285
+387,U02,2026-11-07,Friend,social,30
+388,U02,2026-11-07,Family,social,70
+389,U02,2026-11-07,Family,social,45
+390,U02,2026-11-07,Date,social,80
+391,U02,2026-11-07,Party / group hangout,social,80
+392,U02,2026-11-08,Family,social,105
+393,U02,2026-11-08,Family,social,40
+394,U02,2026-11-08,Study group,academic,70
+395,U02,2026-11-08,Party / group hangout,social,220
+396,U02,2026-11-09,Friend,social,40
+397,U02,2026-11-09,Lecture,academic,80
+398,U02,2026-11-09,Class discussion,academic,10
+399,U02,2026-11-09,Study group,academic,80
+400,U02,2026-11-09,Teacher / office hours,academic,15
+401,U02,2026-11-10,Lecture,academic,60
+402,U02,2026-11-10,Class discussion,academic,25
+403,U02,2026-11-10,Group Work,academic,65
+404,U02,2026-11-10,Friend,social,20
+405,U02,2026-11-10,Class discussion,academic,10
+406,U02,2026-11-11,Class discussion,academic,50
+407,U02,2026-11-11,Lecture,academic,120
+408,U02,2026-11-11,Class discussion,academic,35
+409,U02,2026-11-11,Networking / interview,work,20
+410,U02,2026-11-11,Study group,academic,80
+411,U02,2026-11-11,Study group,academic,160
+412,U02,2026-11-12,Class discussion,academic,35
+413,U02,2026-11-12,Class discussion,academic,40
+414,U02,2026-11-12,Group Work,academic,40
+415,U02,2026-11-12,Class discussion,academic,15
+416,U02,2026-11-12,Class discussion,academic,15
+417,U02,2026-11-12,Group Work,academic,65
+418,U02,2026-11-12,Friend,social,25
+419,U02,2026-11-13,Class discussion,academic,20
+420,U02,2026-11-13,Group Work,academic,25
+421,U02,2026-11-13,Lecture,academic,145
+422,U02,2026-11-13,Lecture,academic,105
+423,U02,2026-11-13,Lecture,academic,120
+424,U02,2026-11-13,Networking / interview,work,55
+425,U02,2026-11-13,Class discussion,academic,20
+426,U02,2026-11-13,Friend,social,20
+427,U02,2026-11-13,Study group,academic,165
+428,U02,2026-11-14,Family,social,25
+429,U02,2026-11-14,Party / group hangout,social,115
+430,U02,2026-11-14,Party / group hangout,social,230
+431,U02,2026-11-14,Friend,social,50
+432,U02,2026-11-14,Party / group hangout,social,260
+433,U02,2026-11-15,Study group,academic,95
+434,U02,2026-11-15,Friend,social,40
+435,U02,2026-11-15,Family,social,35
+436,U02,2026-11-15,Party / group hangout,social,210
+437,U02,2026-11-15,Family,social,35
+438,U02,2026-11-16,Party / group hangout,social,300
+439,U02,2026-11-16,Class discussion,academic,20
+440,U02,2026-11-16,Friend,social,35
+441,U02,2026-11-16,Group Work,academic,85
+442,U02,2026-11-17,Class discussion,academic,35
+443,U02,2026-11-17,Group Work,academic,100
+444,U02,2026-11-17,Class discussion,academic,15
+445,U02,2026-11-17,Lecture,academic,110
+446,U02,2026-11-17,Lecture,academic,95
+447,U02,2026-11-17,Family,social,50
+448,U02,2026-11-18,Class discussion,academic,20
+449,U02,2026-11-18,Party / group hangout,social,110
+450,U02,2026-11-18,Group Work,academic,120
+451,U02,2026-11-18,Lecture,academic,95
+452,U02,2026-11-18,Class discussion,academic,15
+453,U02,2026-11-18,Friend,social,35
+454,U02,2026-11-19,Friend,social,15
+455,U02,2026-11-19,Friend,social,10
+456,U02,2026-11-19,Lecture,academic,140
+457,U02,2026-11-19,Teacher / office hours,academic,20
+458,U02,2026-11-19,Class discussion,academic,20
+459,U02,2026-11-19,Friend,social,25
+460,U02,2026-11-20,Class discussion,academic,10
+461,U02,2026-11-20,Lecture,academic,65
+462,U02,2026-11-20,Group Work,academic,30
+463,U02,2026-11-20,Party / group hangout,social,50
+464,U02,2026-11-20,Teacher / office hours,academic,10
+465,U02,2026-11-20,Party / group hangout,social,115
+466,U02,2026-11-20,Class discussion,academic,50
+467,U02,2026-11-20,Friend,social,25
+468,U02,2026-11-20,Friend,social,20
+469,U02,2026-11-20,Lecture,academic,100
+470,U02,2026-11-21,Friend,social,30
+471,U02,2026-11-21,Friend,social,40
+472,U02,2026-11-21,Party / group hangout,social,180
+473,U02,2026-11-21,Friend,social,40
+474,U02,2026-11-22,Friend,social,40
+475,U02,2026-11-22,Family,social,75
+476,U03,2026-10-12,Class discussion,academic,20
+477,U03,2026-10-12,Lecture,academic,105
+478,U03,2026-10-12,Teacher / office hours,academic,10
+479,U03,2026-10-12,Friend,social,45
+480,U03,2026-10-12,Study group,academic,70
+481,U03,2026-10-12,Friend,social,30
+482,U03,2026-10-13,Class discussion,academic,15
+483,U03,2026-10-13,Party / group hangout,social,190
+484,U03,2026-10-13,Lecture,academic,145
+485,U03,2026-10-13,Class discussion,academic,15
+486,U03,2026-10-13,Family,social,50
+487,U03,2026-10-13,Class discussion,academic,15
+488,U03,2026-10-13,Family,social,55
+489,U03,2026-10-13,Lecture,academic,60
+490,U03,2026-10-13,Friend,social,15
+491,U03,2026-10-13,Lecture,academic,40
+492,U03,2026-10-14,Class discussion,academic,35
+493,U03,2026-10-14,Class discussion,academic,20
+494,U03,2026-10-14,Networking / interview,work,50
+495,U03,2026-10-14,Friend,social,25
+496,U03,2026-10-15,Lecture,academic,105
+497,U03,2026-10-15,Networking / interview,work,50
+498,U03,2026-10-15,Class discussion,academic,60
+499,U03,2026-10-16,Class discussion,academic,20
+500,U03,2026-10-16,Group Work,academic,60
+501,U03,2026-10-16,Friend,social,20
+502,U03,2026-10-16,Group Work,academic,85
+503,U03,2026-10-16,Lecture,academic,45
+504,U03,2026-10-17,Friend,social,20
+505,U03,2026-10-17,Family,social,80
+506,U03,2026-10-17,Party / group hangout,social,135
+507,U03,2026-10-17,Study group,academic,60
+508,U03,2026-10-17,Friend,social,30
+509,U03,2026-10-17,Party / group hangout,social,110
+510,U03,2026-10-17,Party / group hangout,social,280
+511,U03,2026-10-18,Study group,academic,110
+512,U03,2026-10-18,Party / group hangout,social,135
+513,U03,2026-10-19,Class discussion,academic,45
+514,U03,2026-10-19,Class discussion,academic,20
+515,U03,2026-10-19,Class discussion,academic,25
+516,U03,2026-10-19,Class discussion,academic,10
+517,U03,2026-10-19,Group Work,academic,70
+518,U03,2026-10-20,Group Work,academic,50
+519,U03,2026-10-20,Friend,social,20
+520,U03,2026-10-20,Friend,social,20
+521,U03,2026-10-20,Group Work,academic,50
+522,U03,2026-10-21,Friend,social,55
+523,U03,2026-10-21,Friend,social,40
+524,U03,2026-10-21,Group Work,academic,80
+525,U03,2026-10-22,Networking / interview,work,65
+526,U03,2026-10-22,Class discussion,academic,45
+527,U03,2026-10-22,Class discussion,academic,10
+528,U03,2026-10-22,Friend,social,30
+529,U03,2026-10-22,Friend,social,25
+530,U03,2026-10-22,Lecture,academic,70
+531,U03,2026-10-22,Teacher / office hours,academic,15
+532,U03,2026-10-23,Teacher / office hours,academic,25
+533,U03,2026-10-23,Group Work,academic,50
+534,U03,2026-10-23,Friend,social,15
+535,U03,2026-10-23,Lecture,academic,100
+536,U03,2026-10-23,Friend,social,40
+537,U03,2026-10-23,Class discussion,academic,15
+538,U03,2026-10-24,Study group,academic,155
+539,U03,2026-10-24,Party / group hangout,social,155
+540,U03,2026-10-24,Friend,social,20
+541,U03,2026-10-24,Party / group hangout,social,100
+542,U03,2026-10-24,Party / group hangout,social,150
+543,U03,2026-10-24,Party / group hangout,social,170
+544,U03,2026-10-25,Friend,social,35
+545,U03,2026-10-25,Family,social,55
+546,U03,2026-10-25,Party / group hangout,social,120
+547,U03,2026-10-25,Study group,academic,90
+548,U03,2026-10-25,Family,social,60
+549,U03,2026-10-25,Friend,social,30
+550,U03,2026-10-25,Party / group hangout,social,175
+551,U03,2026-10-25,Family,social,25
+552,U03,2026-10-25,Family,social,55
+553,U03,2026-10-26,Friend,social,25
+554,U03,2026-10-26,Lecture,academic,135
+555,U03,2026-10-26,Class discussion,academic,15
+556,U03,2026-10-26,Lecture,academic,65
+557,U03,2026-10-26,Friend,social,65
+558,U03,2026-10-26,Lecture,academic,115
+559,U03,2026-10-26,Lecture,academic,90
+560,U03,2026-10-26,Lecture,academic,150
+561,U03,2026-10-26,Group Work,academic,85
+562,U03,2026-10-26,Lecture,academic,115
+563,U03,2026-10-26,Class discussion,academic,30
+564,U03,2026-10-27,Lecture,academic,85
+565,U03,2026-10-27,Group Work,academic,50
+566,U03,2026-10-27,Lecture,academic,150
+567,U03,2026-10-27,Friend,social,25
+568,U03,2026-10-27,Group Work,academic,125
+569,U03,2026-10-27,Class discussion,academic,30
+570,U03,2026-10-27,Friend,social,35
+571,U03,2026-10-27,Study group,academic,145
+572,U03,2026-10-27,Friend,social,55
+573,U03,2026-10-28,Friend,social,25
+574,U03,2026-10-28,Friend,social,30
+575,U03,2026-10-28,Lecture,academic,110
+576,U03,2026-10-28,Study group,academic,70
+577,U03,2026-10-29,Lecture,academic,80
+578,U03,2026-10-29,Study group,academic,105
+579,U03,2026-10-29,Class discussion,academic,20
+580,U03,2026-10-29,Lecture,academic,85
+581,U03,2026-10-29,Class discussion,academic,10
+582,U03,2026-10-29,Lecture,academic,100
+583,U03,2026-10-29,Family,social,45
+584,U03,2026-10-29,Lecture,academic,110
+585,U03,2026-10-29,Group Work,academic,65
+586,U03,2026-10-29,Group Work,academic,55
+587,U03,2026-10-30,Friend,social,55
+588,U03,2026-10-30,Group Work,academic,45
+589,U03,2026-10-30,Class discussion,academic,25
+590,U03,2026-10-30,Class discussion,academic,25
+591,U03,2026-10-30,Group Work,academic,45
+592,U03,2026-10-30,Study group,academic,175
+593,U03,2026-10-31,Study group,academic,65
+594,U03,2026-10-31,Study group,academic,95
+595,U03,2026-10-31,Family,social,35
+596,U03,2026-10-31,Friend,social,45
+597,U03,2026-10-31,Family,social,55
+598,U03,2026-11-01,Family,social,55
+599,U03,2026-11-01,Friend,social,40
+600,U03,2026-11-01,Study group,academic,70
+601,U03,2026-11-01,Study group,academic,160
+602,U03,2026-11-01,Friend,social,45
+603,U03,2026-11-02,Class discussion,academic,25
+604,U03,2026-11-02,Class discussion,academic,45
+605,U03,2026-11-02,Class discussion,academic,15
+606,U03,2026-11-02,Friend,social,40
+607,U03,2026-11-02,Teacher / office hours,academic,10
+608,U03,2026-11-02,Group Work,academic,35
+609,U03,2026-11-02,Teacher / office hours,academic,10
+610,U03,2026-11-02,Friend,social,15
+611,U03,2026-11-02,Friend,social,20
+612,U03,2026-11-03,Lecture,academic,120
+613,U03,2026-11-03,Lecture,academic,115
+614,U03,2026-11-03,Teacher / office hours,academic,15
+615,U03,2026-11-03,Lecture,academic,140
+616,U03,2026-11-03,Family,social,30
+617,U03,2026-11-03,Lecture,academic,115
+618,U03,2026-11-03,Teacher / office hours,academic,20
+619,U03,2026-11-03,Class discussion,academic,40
+620,U03,2026-11-03,Friend,social,45
+621,U03,2026-11-04,Teacher / office hours,academic,15
+622,U03,2026-11-04,Teacher / office hours,academic,30
+623,U03,2026-11-04,Lecture,academic,95
+624,U03,2026-11-04,Lecture,academic,50
+625,U03,2026-11-04,Party / group hangout,social,160
+626,U03,2026-11-04,Friend,social,40
+627,U03,2026-11-04,Class discussion,academic,45
+628,U03,2026-11-04,Lecture,academic,80
+629,U03,2026-11-05,Study group,academic,95
+630,U03,2026-11-05,Class discussion,academic,55
+631,U03,2026-11-05,Class discussion,academic,40
+632,U03,2026-11-06,Study group,academic,160
+633,U03,2026-11-06,Lecture,academic,60
+634,U03,2026-11-06,Party / group hangout,social,170
+635,U03,2026-11-06,Friend,social,20
+636,U03,2026-11-06,Friend,social,30
+637,U03,2026-11-06,Class discussion,academic,30
+638,U03,2026-11-07,Party / group hangout,social,95
+639,U03,2026-11-07,Family,social,90
+640,U03,2026-11-08,Study group,academic,95
+641,U03,2026-11-08,Family,social,45
+642,U03,2026-11-08,Party / group hangout,social,165
+643,U03,2026-11-08,Family,social,65
+644,U03,2026-11-09,Friend,social,45
+645,U03,2026-11-09,Networking / interview,work,30
+646,U03,2026-11-09,Class discussion,academic,25
+647,U03,2026-11-09,Class discussion,academic,45
+648,U03,2026-11-09,Teacher / office hours,academic,10
+649,U03,2026-11-09,Group Work,academic,20
+650,U03,2026-11-09,Class discussion,academic,25
+651,U03,2026-11-10,Class discussion,academic,25
+652,U03,2026-11-10,Class discussion,academic,40
+653,U03,2026-11-10,Lecture,academic,75
+654,U03,2026-11-10,Study group,academic,85
+655,U03,2026-11-10,Group Work,academic,60
+656,U03,2026-11-11,Teacher / office hours,academic,25
+657,U03,2026-11-11,Party / group hangout,social,85
+658,U03,2026-11-11,Study group,academic,90
+659,U03,2026-11-11,Friend,social,15
+660,U03,2026-11-11,Study group,academic,70
+661,U03,2026-11-11,Study group,academic,110
+662,U03,2026-11-11,Group Work,academic,20
+663,U03,2026-11-11,Networking / interview,work,50
+664,U03,2026-11-11,Lecture,academic,80
+665,U03,2026-11-12,Group Work,academic,95
+666,U03,2026-11-12,Group Work,academic,90
+667,U03,2026-11-12,Friend,social,40
+668,U03,2026-11-12,Class discussion,academic,30
+669,U03,2026-11-12,Group Work,academic,80
+670,U03,2026-11-12,Study group,academic,90
+671,U03,2026-11-12,Teacher / office hours,academic,15
+672,U03,2026-11-13,Class discussion,academic,45
+673,U03,2026-11-13,Class discussion,academic,40
+674,U03,2026-11-13,Class discussion,academic,30
+675,U03,2026-11-13,Party / group hangout,social,135
+676,U03,2026-11-13,Networking / interview,work,40
+677,U03,2026-11-13,Lecture,academic,185
+678,U03,2026-11-13,Party / group hangout,social,280
+679,U03,2026-11-14,Party / group hangout,social,235
+680,U03,2026-11-14,Friend,social,45
+681,U03,2026-11-14,Party / group hangout,social,85
+682,U03,2026-11-14,Friend,social,45
+683,U03,2026-11-15,Family,social,80
+684,U03,2026-11-15,Friend,social,30
+685,U03,2026-11-15,Date,social,115
+686,U03,2026-11-16,Class discussion,academic,30
+687,U03,2026-11-16,Party / group hangout,social,220
+688,U03,2026-11-16,Lecture,academic,80
+689,U03,2026-11-16,Friend,social,55
+690,U03,2026-11-16,Friend,social,40
+691,U03,2026-11-17,Group Work,academic,50
+692,U03,2026-11-17,Networking / interview,work,30
+693,U03,2026-11-17,Friend,social,50
+694,U03,2026-11-17,Lecture,academic,370
+695,U03,2026-11-18,Friend,social,20
+696,U03,2026-11-18,Study group,academic,125
+697,U03,2026-11-18,Group Work,academic,20
+698,U03,2026-11-18,Family,social,50
+699,U03,2026-11-18,Lecture,academic,115
+700,U03,2026-11-18,Teacher / office hours,academic,10
+701,U03,2026-11-18,Lecture,academic,90
+702,U03,2026-11-19,Friend,social,60
+703,U03,2026-11-19,Friend,social,50
+704,U03,2026-11-19,Lecture,academic,120
+705,U03,2026-11-19,Friend,social,40
+706,U03,2026-11-20,Lecture,academic,110
+707,U03,2026-11-20,Teacher / office hours,academic,10
+708,U03,2026-11-20,Teacher / office hours,academic,25
+709,U03,2026-11-20,Class discussion,academic,15
+710,U03,2026-11-20,Class discussion,academic,20
+711,U03,2026-11-20,Networking / interview,work,45
+712,U03,2026-11-20,Group Work,academic,195
+713,U03,2026-11-20,Teacher / office hours,academic,20
+714,U03,2026-11-20,Class discussion,academic,30
+715,U03,2026-11-20,Friend,social,20
+716,U03,2026-11-21,Friend,social,25
+717,U03,2026-11-21,Friend,social,55
+718,U03,2026-11-21,Friend,social,45
+719,U03,2026-11-22,Friend,social,25
+720,U04,2026-10-12,Lecture,academic,190
+721,U04,2026-10-12,Family,social,60
+722,U04,2026-10-12,Family,social,65
+723,U04,2026-10-12,Family,social,85
+724,U04,2026-10-12,Group Work,academic,90
+725,U04,2026-10-12,Friend,social,20
+726,U04,2026-10-12,Teacher / office hours,academic,10
+727,U04,2026-10-13,Class discussion,academic,30
+728,U04,2026-10-13,Friend,social,55
+729,U04,2026-10-13,Lecture,academic,155
+730,U04,2026-10-13,Class discussion,academic,15
+731,U04,2026-10-13,Class discussion,academic,15
+732,U04,2026-10-13,Party / group hangout,social,325
+733,U04,2026-10-13,Friend,social,25
+734,U04,2026-10-14,Class discussion,academic,20
+735,U04,2026-10-14,Lecture,academic,215
+736,U04,2026-10-14,Friend,social,55
+737,U04,2026-10-14,Friend,social,90
+738,U04,2026-10-14,Class discussion,academic,20
+739,U04,2026-10-14,Friend,social,35
+740,U04,2026-10-14,Friend,social,30
+741,U04,2026-10-14,Lecture,academic,95
+742,U04,2026-10-14,Group Work,academic,55
+743,U04,2026-10-14,Class discussion,academic,40
+744,U04,2026-10-15,Friend,social,10
+745,U04,2026-10-15,Networking / interview,work,70
+746,U04,2026-10-15,Study group,academic,100
+747,U04,2026-10-15,Party / group hangout,social,230
+748,U04,2026-10-16,Party / group hangout,social,235
+749,U04,2026-10-16,Class discussion,academic,30
+750,U04,2026-10-16,Class discussion,academic,40
+751,U04,2026-10-17,Friend,social,50
+752,U04,2026-10-17,Friend,social,65
+753,U04,2026-10-17,Family,social,75
+754,U04,2026-10-18,Family,social,70
+755,U04,2026-10-18,Date,social,100
+756,U04,2026-10-18,Friend,social,35
+757,U04,2026-10-18,Family,social,40
+758,U04,2026-10-19,Group Work,academic,175
+759,U04,2026-10-19,Class discussion,academic,25
+760,U04,2026-10-19,Class discussion,academic,15
+761,U04,2026-10-19,Family,social,30
+762,U04,2026-10-19,Class discussion,academic,15
+763,U04,2026-10-19,Networking / interview,work,65
+764,U04,2026-10-19,Lecture,academic,50
+765,U04,2026-10-20,Class discussion,academic,40
+766,U04,2026-10-20,Class discussion,academic,25
+767,U04,2026-10-20,Group Work,academic,70
+768,U04,2026-10-20,Group Work,academic,65
+769,U04,2026-10-20,Lecture,academic,95
+770,U04,2026-10-20,Family,social,40
+771,U04,2026-10-20,Family,social,70
+772,U04,2026-10-20,Lecture,academic,90
+773,U04,2026-10-20,Class discussion,academic,15
+774,U04,2026-10-20,Class discussion,academic,15
+775,U04,2026-10-21,Family,social,30
+776,U04,2026-10-21,Networking / interview,work,20
+777,U04,2026-10-21,Study group,academic,60
+778,U04,2026-10-21,Class discussion,academic,10
+779,U04,2026-10-22,Study group,academic,75
+780,U04,2026-10-22,Class discussion,academic,20
+781,U04,2026-10-22,Friend,social,35
+782,U04,2026-10-22,Class discussion,academic,30
+783,U04,2026-10-22,Class discussion,academic,25
+784,U04,2026-10-22,Family,social,120
+785,U04,2026-10-22,Lecture,academic,155
+786,U04,2026-10-22,Class discussion,academic,20
+787,U04,2026-10-22,Lecture,academic,130
+788,U04,2026-10-23,Lecture,academic,135
+789,U04,2026-10-23,Group Work,academic,100
+790,U04,2026-10-23,Class discussion,academic,25
+791,U04,2026-10-24,Family,social,50
+792,U04,2026-10-24,Family,social,35
+793,U04,2026-10-24,Friend,social,20
+794,U04,2026-10-24,Family,social,50
+795,U04,2026-10-25,Date,social,110
+796,U04,2026-10-25,Friend,social,50
+797,U04,2026-10-25,Family,social,25
+798,U04,2026-10-25,Family,social,75
+799,U04,2026-10-25,Friend,social,50
+800,U04,2026-10-26,Family,social,60
+801,U04,2026-10-26,Class discussion,academic,45
+802,U04,2026-10-26,Class discussion,academic,15
+803,U04,2026-10-26,Lecture,academic,90
+804,U04,2026-10-26,Lecture,academic,75
+805,U04,2026-10-26,Lecture,academic,60
+806,U04,2026-10-27,Group Work,academic,45
+807,U04,2026-10-27,Family,social,45
+808,U04,2026-10-27,Lecture,academic,60
+809,U04,2026-10-27,Study group,academic,100
+810,U04,2026-10-27,Friend,social,30
+811,U04,2026-10-28,Friend,social,75
+812,U04,2026-10-28,Friend,social,20
+813,U04,2026-10-28,Lecture,academic,145
+814,U04,2026-10-28,Group Work,academic,55
+815,U04,2026-10-28,Group Work,academic,40
+816,U04,2026-10-29,Class discussion,academic,35
+817,U04,2026-10-29,Friend,social,45
+818,U04,2026-10-29,Family,social,15
+819,U04,2026-10-29,Study group,academic,180
+820,U04,2026-10-29,Lecture,academic,70
+821,U04,2026-10-29,Friend,social,15
+822,U04,2026-10-29,Class discussion,academic,30
+823,U04,2026-10-29,Friend,social,30
+824,U04,2026-10-29,Teacher / office hours,academic,10
+825,U04,2026-10-29,Class discussion,academic,10
+826,U04,2026-10-30,Lecture,academic,130
+827,U04,2026-10-30,Lecture,academic,55
+828,U04,2026-10-30,Friend,social,20
+829,U04,2026-10-30,Lecture,academic,85
+830,U04,2026-10-30,Friend,social,45
+831,U04,2026-10-30,Networking / interview,work,45
+832,U04,2026-10-30,Family,social,25
+833,U04,2026-10-30,Party / group hangout,social,295
+834,U04,2026-10-30,Class discussion,academic,10
+835,U04,2026-10-30,Networking / interview,work,85
+836,U04,2026-10-31,Study group,academic,85
+837,U04,2026-10-31,Party / group hangout,social,105
+838,U04,2026-10-31,Party / group hangout,social,265
+839,U04,2026-10-31,Date,social,275
+840,U04,2026-11-01,Friend,social,30
+841,U04,2026-11-01,Friend,social,20
+842,U04,2026-11-01,Date,social,50
+843,U04,2026-11-01,Study group,academic,160
+844,U04,2026-11-01,Party / group hangout,social,95
+845,U04,2026-11-01,Study group,academic,130
+846,U04,2026-11-01,Friend,social,30
+847,U04,2026-11-01,Family,social,40
+848,U04,2026-11-01,Family,social,30
+849,U04,2026-11-01,Party / group hangout,social,270
+850,U04,2026-11-02,Lecture,academic,30
+851,U04,2026-11-02,Friend,social,50
+852,U04,2026-11-02,Party / group hangout,social,65
+853,U04,2026-11-02,Group Work,academic,85
+854,U04,2026-11-03,Lecture,academic,205
+855,U04,2026-11-03,Lecture,academic,145
+856,U04,2026-11-03,Friend,social,40
+857,U04,2026-11-03,Class discussion,academic,30
+858,U04,2026-11-03,Friend,social,25
+859,U04,2026-11-03,Lecture,academic,145
+860,U04,2026-11-03,Lecture,academic,80
+861,U04,2026-11-04,Group Work,academic,40
+862,U04,2026-11-04,Networking / interview,work,45
+863,U04,2026-11-04,Group Work,academic,60
+864,U04,2026-11-04,Friend,social,15
+865,U04,2026-11-04,Friend,social,35
+866,U04,2026-11-04,Family,social,70
+867,U04,2026-11-04,Class discussion,academic,40
+868,U04,2026-11-04,Family,social,30
+869,U04,2026-11-04,Group Work,academic,55
+870,U04,2026-11-04,Teacher / office hours,academic,10
+871,U04,2026-11-05,Class discussion,academic,25
+872,U04,2026-11-05,Group Work,academic,45
+873,U04,2026-11-05,Friend,social,30
+874,U04,2026-11-05,Class discussion,academic,20
+875,U04,2026-11-05,Lecture,academic,100
+876,U04,2026-11-05,Study group,academic,140
+877,U04,2026-11-06,Family,social,70
+878,U04,2026-11-06,Party / group hangout,social,130
+879,U04,2026-11-06,Friend,social,20
+880,U04,2026-11-06,Group Work,academic,70
+881,U04,2026-11-06,Teacher / office hours,academic,20
+882,U04,2026-11-06,Lecture,academic,85
+883,U04,2026-11-07,Family,social,60
+884,U04,2026-11-07,Family,social,65
+885,U04,2026-11-07,Party / group hangout,social,115
+886,U04,2026-11-08,Friend,social,40
+887,U04,2026-11-08,Friend,social,45
+888,U04,2026-11-08,Party / group hangout,social,140
+889,U04,2026-11-08,Friend,social,25
+890,U04,2026-11-09,Lecture,academic,80
+891,U04,2026-11-09,Lecture,academic,130
+892,U04,2026-11-09,Group Work,academic,105
+893,U04,2026-11-09,Study group,academic,50
+894,U04,2026-11-09,Friend,social,20
+895,U04,2026-11-09,Group Work,academic,120
+896,U04,2026-11-09,Friend,social,20
+897,U04,2026-11-10,Networking / interview,work,45
+898,U04,2026-11-10,Friend,social,20
+899,U04,2026-11-10,Friend,social,30
+900,U04,2026-11-10,Group Work,academic,35
+901,U04,2026-11-10,Group Work,academic,50
+902,U04,2026-11-11,Lecture,academic,50
+903,U04,2026-11-11,Friend,social,40
+904,U04,2026-11-11,Teacher / office hours,academic,15
+905,U04,2026-11-11,Teacher / office hours,academic,10
+906,U04,2026-11-11,Class discussion,academic,20
+907,U04,2026-11-11,Lecture,academic,130
+908,U04,2026-11-11,Study group,academic,60
+909,U04,2026-11-11,Teacher / office hours,academic,10
+910,U04,2026-11-11,Family,social,45
+911,U04,2026-11-12,Study group,academic,55
+912,U04,2026-11-12,Friend,social,25
+913,U04,2026-11-12,Lecture,academic,130
+914,U04,2026-11-12,Lecture,academic,70
+915,U04,2026-11-12,Class discussion,academic,10
+916,U04,2026-11-12,Class discussion,academic,10
+917,U04,2026-11-12,Class discussion,academic,25
+918,U04,2026-11-12,Group Work,academic,85
+919,U04,2026-11-12,Friend,social,60
+920,U04,2026-11-12,Study group,academic,205
+921,U04,2026-11-12,Group Work,academic,40
+922,U04,2026-11-12,Group Work,academic,25
+923,U04,2026-11-13,Study group,academic,65
+924,U04,2026-11-13,Study group,academic,30
+925,U04,2026-11-13,Study group,academic,220
+926,U04,2026-11-14,Family,social,60
+927,U04,2026-11-14,Party / group hangout,social,125
+928,U04,2026-11-14,Family,social,50
+929,U04,2026-11-14,Party / group hangout,social,320
+930,U04,2026-11-15,Friend,social,40
+931,U04,2026-11-15,Family,social,75
+932,U04,2026-11-15,Friend,social,25
+933,U04,2026-11-15,Family,social,115
+934,U04,2026-11-16,Friend,social,20
+935,U04,2026-11-16,Study group,academic,230
+936,U04,2026-11-16,Group Work,academic,55
+937,U04,2026-11-16,Family,social,40
+938,U04,2026-11-16,Lecture,academic,90
+939,U04,2026-11-16,Friend,social,40
+940,U04,2026-11-17,Friend,social,70
+941,U04,2026-11-17,Lecture,academic,105
+942,U04,2026-11-18,Lecture,academic,50
+943,U04,2026-11-18,Lecture,academic,140
+944,U04,2026-11-18,Family,social,40
+945,U04,2026-11-18,Teacher / office hours,academic,20
+946,U04,2026-11-18,Teacher / office hours,academic,25
+947,U04,2026-11-18,Lecture,academic,120
+948,U04,2026-11-19,Lecture,academic,75
+949,U04,2026-11-19,Family,social,65
+950,U04,2026-11-19,Family,social,55
+951,U04,2026-11-19,Class discussion,academic,20
+952,U04,2026-11-19,Class discussion,academic,30
+953,U04,2026-11-19,Friend,social,45
+954,U04,2026-11-19,Class discussion,academic,65
+955,U04,2026-11-20,Lecture,academic,100
+956,U04,2026-11-20,Lecture,academic,185
+957,U04,2026-11-20,Group Work,academic,85
+958,U04,2026-11-20,Lecture,academic,40
+959,U04,2026-11-21,Study group,academic,50
+960,U04,2026-11-21,Family,social,20
+961,U04,2026-11-21,Family,social,20
+962,U04,2026-11-21,Friend,social,15
+963,U04,2026-11-21,Friend,social,20
+964,U04,2026-11-21,Family,social,40
+965,U04,2026-11-21,Party / group hangout,social,250
+966,U04,2026-11-21,Family,social,30
+967,U04,2026-11-21,Friend,social,50
+968,U04,2026-11-21,Friend,social,20
+969,U04,2026-11-21,Party / group hangout,social,230
+970,U04,2026-11-22,Friend,social,25
+971,U04,2026-11-22,Family,social,50
+972,U04,2026-11-22,Date,social,70
+973,U04,2026-11-22,Friend,social,40
+974,U05,2026-10-12,Friend,social,30
+975,U05,2026-10-12,Class discussion,academic,25
+976,U05,2026-10-12,Work shift,work,305
+977,U05,2026-10-12,Group Work,academic,75
+978,U05,2026-10-12,Class discussion,academic,25
+979,U05,2026-10-12,Lecture,academic,45
+980,U05,2026-10-13,Group Work,academic,45
+981,U05,2026-10-13,Class discussion,academic,20
+982,U05,2026-10-13,Friend,social,30
+983,U05,2026-10-14,Group Work,academic,35
+984,U05,2026-10-14,Lecture,academic,75
+985,U05,2026-10-14,Teacher / office hours,academic,10
+986,U05,2026-10-15,Lecture,academic,105
+987,U05,2026-10-15,Class discussion,academic,20
+988,U05,2026-10-15,Group Work,academic,65
+989,U05,2026-10-15,Lecture,academic,35
+990,U05,2026-10-15,Family,social,50
+991,U05,2026-10-16,Friend,social,15
+992,U05,2026-10-16,Study group,academic,90
+993,U05,2026-10-16,Family,social,65
+994,U05,2026-10-16,Work shift,work,355
+995,U05,2026-10-16,Class discussion,academic,10
+996,U05,2026-10-16,Friend,social,15
+997,U05,2026-10-16,Lecture,academic,75
+998,U05,2026-10-16,Study group,academic,90
+999,U05,2026-10-16,Teacher / office hours,academic,15
+1000,U05,2026-10-17,Work shift,work,320
+1001,U05,2026-10-17,Family,social,45
+1002,U05,2026-10-17,Family,social,70
+1003,U05,2026-10-17,Family,social,35
+1004,U05,2026-10-17,Family,social,55
+1005,U05,2026-10-17,Study group,academic,40
+1006,U05,2026-10-17,Friend,social,30
+1007,U05,2026-10-17,Friend,social,50
+1008,U05,2026-10-18,Friend,social,15
+1009,U05,2026-10-19,Family,social,35
+1010,U05,2026-10-19,Class discussion,academic,15
+1011,U05,2026-10-19,Friend,social,30
+1012,U05,2026-10-19,Teacher / office hours,academic,10
+1013,U05,2026-10-19,Group Work,academic,70
+1014,U05,2026-10-19,Friend,social,35
+1015,U05,2026-10-20,Lecture,academic,115
+1016,U05,2026-10-20,Work meeting,work,40
+1017,U05,2026-10-20,Work meeting,work,45
+1018,U05,2026-10-20,Class discussion,academic,20
+1019,U05,2026-10-20,Friend,social,20
+1020,U05,2026-10-20,Work shift,work,170
+1021,U05,2026-10-20,Class discussion,academic,40
+1022,U05,2026-10-20,Lecture,academic,85
+1023,U05,2026-10-20,Class discussion,academic,10
+1024,U05,2026-10-20,Work shift,work,275
+1025,U05,2026-10-21,Friend,social,15
+1026,U05,2026-10-21,Study group,academic,85
+1027,U05,2026-10-21,Group Work,academic,30
+1028,U05,2026-10-21,Lecture,academic,55
+1029,U05,2026-10-21,Group Work,academic,80
+1030,U05,2026-10-22,Friend,social,20
+1031,U05,2026-10-22,Friend,social,25
+1032,U05,2026-10-22,Class discussion,academic,15
+1033,U05,2026-10-22,Lecture,academic,65
+1034,U05,2026-10-22,Friend,social,50
+1035,U05,2026-10-22,Group Work,academic,45
+1036,U05,2026-10-23,Class discussion,academic,20
+1037,U05,2026-10-23,Work meeting,work,30
+1038,U05,2026-10-23,Group Work,academic,55
+1039,U05,2026-10-23,Study group,academic,125
+1040,U05,2026-10-23,Party / group hangout,social,210
+1041,U05,2026-10-23,Party / group hangout,social,160
+1042,U05,2026-10-23,Lecture,academic,95
+1043,U05,2026-10-23,Teacher / office hours,academic,60
+1044,U05,2026-10-23,Work meeting,work,30
+1045,U05,2026-10-23,Party / group hangout,social,440
+1046,U05,2026-10-24,Date,social,75
+1047,U05,2026-10-24,Friend,social,30
+1048,U05,2026-10-24,Friend,social,50
+1049,U05,2026-10-25,Family,social,50
+1050,U05,2026-10-25,Work shift,work,320
+1051,U05,2026-10-25,Family,social,50
+1052,U05,2026-10-25,Family,social,30
+1053,U05,2026-10-26,Friend,social,20
+1054,U05,2026-10-26,Class discussion,academic,20
+1055,U05,2026-10-26,Work meeting,work,25
+1056,U05,2026-10-26,Group Work,academic,80
+1057,U05,2026-10-26,Work meeting,work,35
+1058,U05,2026-10-26,Work shift,work,335
+1059,U05,2026-10-26,Friend,social,40
+1060,U05,2026-10-27,Friend,social,20
+1061,U05,2026-10-27,Group Work,academic,30
+1062,U05,2026-10-27,Friend,social,25
+1063,U05,2026-10-27,Networking / interview,work,40
+1064,U05,2026-10-27,Class discussion,academic,15
+1065,U05,2026-10-28,Class discussion,academic,25
+1066,U05,2026-10-28,Party / group hangout,social,90
+1067,U05,2026-10-29,Networking / interview,work,55
+1068,U05,2026-10-29,Work shift,work,190
+1069,U05,2026-10-29,Friend,social,20
+1070,U05,2026-10-29,Friend,social,20
+1071,U05,2026-10-29,Lecture,academic,85
+1072,U05,2026-10-29,Class discussion,academic,20
+1073,U05,2026-10-30,Class discussion,academic,25
+1074,U05,2026-10-30,Friend,social,25
+1075,U05,2026-10-30,Networking / interview,work,40
+1076,U05,2026-10-30,Work shift,work,100
+1077,U05,2026-10-30,Party / group hangout,social,105
+1078,U05,2026-10-31,Friend,social,20
+1079,U05,2026-10-31,Party / group hangout,social,170
+1080,U05,2026-10-31,Work shift,work,125
+1081,U05,2026-10-31,Work shift,work,195
+1082,U05,2026-11-01,Family,social,25
+1083,U05,2026-11-01,Family,social,70
+1084,U05,2026-11-01,Friend,social,30
+1085,U05,2026-11-02,Class discussion,academic,10
+1086,U05,2026-11-02,Class discussion,academic,35
+1087,U05,2026-11-02,Study group,academic,100
+1088,U05,2026-11-02,Class discussion,academic,25
+1089,U05,2026-11-02,Class discussion,academic,25
+1090,U05,2026-11-02,Friend,social,15
+1091,U05,2026-11-02,Friend,social,45
+1092,U05,2026-11-02,Work meeting,work,20
+1093,U05,2026-11-03,Networking / interview,work,20
+1094,U05,2026-11-03,Group Work,academic,60
+1095,U05,2026-11-03,Teacher / office hours,academic,40
+1096,U05,2026-11-03,Teacher / office hours,academic,50
+1097,U05,2026-11-03,Friend,social,20
+1098,U05,2026-11-03,Friend,social,25
+1099,U05,2026-11-04,Friend,social,20
+1100,U05,2026-11-04,Friend,social,20
+1101,U05,2026-11-04,Work shift,work,530
+1102,U05,2026-11-05,Work shift,work,435
+1103,U05,2026-11-05,Friend,social,25
+1104,U05,2026-11-05,Class discussion,academic,10
+1105,U05,2026-11-05,Class discussion,academic,15
+1106,U05,2026-11-05,Study group,academic,80
+1107,U05,2026-11-05,Class discussion,academic,15
+1108,U05,2026-11-05,Work meeting,work,165
+1109,U05,2026-11-05,Work meeting,work,85
+1110,U05,2026-11-06,Friend,social,20
+1111,U05,2026-11-06,Class discussion,academic,15
+1112,U05,2026-11-06,Friend,social,55
+1113,U05,2026-11-06,Family,social,35
+1114,U05,2026-11-06,Group Work,academic,80
+1115,U05,2026-11-06,Friend,social,35
+1116,U05,2026-11-06,Class discussion,academic,35
+1117,U05,2026-11-07,Family,social,70
+1118,U05,2026-11-07,Party / group hangout,social,115
+1119,U05,2026-11-08,Friend,social,15
+1120,U05,2026-11-08,Family,social,55
+1121,U05,2026-11-08,Family,social,40
+1122,U05,2026-11-08,Family,social,25
+1123,U05,2026-11-08,Study group,academic,60
+1124,U05,2026-11-08,Friend,social,20
+1125,U05,2026-11-09,Lecture,academic,85
+1126,U05,2026-11-09,Class discussion,academic,15
+1127,U05,2026-11-09,Group Work,academic,70
+1128,U05,2026-11-09,Lecture,academic,55
+1129,U05,2026-11-09,Teacher / office hours,academic,20
+1130,U05,2026-11-09,Lecture,academic,85
+1131,U05,2026-11-09,Teacher / office hours,academic,10
+1132,U05,2026-11-10,Group Work,academic,40
+1133,U05,2026-11-10,Friend,social,45
+1134,U05,2026-11-10,Work meeting,work,35
+1135,U05,2026-11-10,Group Work,academic,55
+1136,U05,2026-11-10,Lecture,academic,155
+1137,U05,2026-11-10,Class discussion,academic,25
+1138,U05,2026-11-10,Group Work,academic,65
+1139,U05,2026-11-10,Family,social,50
+1140,U05,2026-11-11,Group Work,academic,50
+1141,U05,2026-11-11,Work shift,work,205
+1142,U05,2026-11-11,Work meeting,work,30
+1143,U05,2026-11-11,Study group,academic,45
+1144,U05,2026-11-11,Lecture,academic,165
+1145,U05,2026-11-11,Study group,academic,90
+1146,U05,2026-11-11,Lecture,academic,40
+1147,U05,2026-11-11,Teacher / office hours,academic,15
+1148,U05,2026-11-12,Friend,social,15
+1149,U05,2026-11-12,Work meeting,work,35
+1150,U05,2026-11-12,Class discussion,academic,15
+1151,U05,2026-11-12,Lecture,academic,120
+1152,U05,2026-11-12,Group Work,academic,45
+1153,U05,2026-11-12,Study group,academic,175
+1154,U05,2026-11-12,Family,social,20
+1155,U05,2026-11-13,Work meeting,work,30
+1156,U05,2026-11-13,Work shift,work,390
+1157,U05,2026-11-13,Group Work,academic,35
+1158,U05,2026-11-13,Family,social,30
+1159,U05,2026-11-13,Teacher / office hours,academic,15
+1160,U05,2026-11-14,Party / group hangout,social,200
+1161,U05,2026-11-14,Study group,academic,60
+1162,U05,2026-11-15,Family,social,55
+1163,U05,2026-11-15,Friend,social,30
+1164,U05,2026-11-15,Family,social,65
+1165,U05,2026-11-16,Lecture,academic,135
+1166,U05,2026-11-16,Work shift,work,235
+1167,U05,2026-11-16,Class discussion,academic,35
+1168,U05,2026-11-16,Work meeting,work,65
+1169,U05,2026-11-16,Party / group hangout,social,275
+1170,U05,2026-11-16,Work meeting,work,25
+1171,U05,2026-11-16,Friend,social,20
+1172,U05,2026-11-16,Lecture,academic,140
+1173,U05,2026-11-17,Friend,social,30
+1174,U05,2026-11-17,Family,social,80
+1175,U05,2026-11-17,Friend,social,60
+1176,U05,2026-11-18,Class discussion,academic,10
+1177,U05,2026-11-18,Friend,social,55
+1178,U05,2026-11-18,Lecture,academic,135
+1179,U05,2026-11-18,Group Work,academic,95
+1180,U05,2026-11-18,Friend,social,10
+1181,U05,2026-11-19,Study group,academic,75
+1182,U05,2026-11-19,Friend,social,55
+1183,U05,2026-11-19,Work meeting,work,35
+1184,U05,2026-11-19,Teacher / office hours,academic,15
+1185,U05,2026-11-19,Work meeting,work,35
+1186,U05,2026-11-19,Class discussion,academic,20
+1187,U05,2026-11-19,Lecture,academic,150
+1188,U05,2026-11-20,Class discussion,academic,25
+1189,U05,2026-11-20,Friend,social,30
+1190,U05,2026-11-20,Friend,social,90
+1191,U05,2026-11-20,Lecture,academic,55
+1192,U05,2026-11-20,Group Work,academic,40
+1193,U05,2026-11-20,Group Work,academic,75
+1194,U05,2026-11-20,Friend,social,25
+1195,U05,2026-11-20,Study group,academic,145
+1196,U05,2026-11-21,Work shift,work,165
+1197,U05,2026-11-21,Work shift,work,70
+1198,U05,2026-11-21,Friend,social,15
+1199,U05,2026-11-21,Party / group hangout,social,115
+1200,U05,2026-11-21,Friend,social,60
+1201,U05,2026-11-21,Friend,social,50
+1202,U05,2026-11-22,Party / group hangout,social,210
+1203,U05,2026-11-22,Friend,social,40
+1204,U05,2026-11-22,Family,social,25
+1205,U05,2026-11-22,Party / group hangout,social,275
+1206,U05,2026-11-22,Party / group hangout,social,210
+1207,U05,2026-11-22,Family,social,65
+1208,U06,2026-10-12,Class discussion,academic,15
+1209,U06,2026-10-12,Class discussion,academic,10
+1210,U06,2026-10-12,Family,social,40
+1211,U06,2026-10-12,Friend,social,40
+1212,U06,2026-10-12,Study group,academic,65
+1213,U06,2026-10-12,Friend,social,20
+1214,U06,2026-10-12,Lecture,academic,165
+1215,U06,2026-10-12,Teacher / office hours,academic,30
+1216,U06,2026-10-12,Friend,social,55
+1217,U06,2026-10-12,Class discussion,academic,20
+1218,U06,2026-10-13,Friend,social,50
+1219,U06,2026-10-13,Friend,social,60
+1220,U06,2026-10-13,Lecture,academic,220
+1221,U06,2026-10-13,Lecture,academic,130
+1222,U06,2026-10-13,Friend,social,20
+1223,U06,2026-10-14,Teacher / office hours,academic,15
+1224,U06,2026-10-14,Group Work,academic,155
+1225,U06,2026-10-14,Lecture,academic,95
+1226,U06,2026-10-14,Group Work,academic,60
+1227,U06,2026-10-14,Friend,social,10
+1228,U06,2026-10-14,Class discussion,academic,15
+1229,U06,2026-10-14,Class discussion,academic,30
+1230,U06,2026-10-14,Group Work,academic,40
+1231,U06,2026-10-14,Group Work,academic,70
+1232,U06,2026-10-14,Group Work,academic,55
+1233,U06,2026-10-15,Class discussion,academic,10
+1234,U06,2026-10-15,Friend,social,15
+1235,U06,2026-10-15,Work meeting,work,35
+1236,U06,2026-10-15,Class discussion,academic,30
+1237,U06,2026-10-16,Lecture,academic,140
+1238,U06,2026-10-16,Family,social,35
+1239,U06,2026-10-16,Work shift,work,130
+1240,U06,2026-10-16,Class discussion,academic,25
+1241,U06,2026-10-16,Friend,social,30
+1242,U06,2026-10-16,Group Work,academic,25
+1243,U06,2026-10-16,Lecture,academic,150
+1244,U06,2026-10-16,Group Work,academic,25
+1245,U06,2026-10-17,Party / group hangout,social,185
+1246,U06,2026-10-17,Friend,social,35
+1247,U06,2026-10-17,Friend,social,20
+1248,U06,2026-10-17,Family,social,45
+1249,U06,2026-10-17,Date,social,120
+1250,U06,2026-10-18,Work shift,work,130
+1251,U06,2026-10-18,Family,social,65
+1252,U06,2026-10-18,Family,social,50
+1253,U06,2026-10-18,Work shift,work,700
+1254,U06,2026-10-18,Work shift,work,390
+1255,U06,2026-10-19,Family,social,70
+1256,U06,2026-10-19,Work meeting,work,65
+1257,U06,2026-10-19,Teacher / office hours,academic,10
+1258,U06,2026-10-19,Friend,social,15
+1259,U06,2026-10-19,Work shift,work,285
+1260,U06,2026-10-19,Group Work,academic,60
+1261,U06,2026-10-19,Work meeting,work,30
+1262,U06,2026-10-20,Friend,social,35
+1263,U06,2026-10-20,Lecture,academic,170
+1264,U06,2026-10-20,Work meeting,work,65
+1265,U06,2026-10-20,Friend,social,35
+1266,U06,2026-10-20,Friend,social,30
+1267,U06,2026-10-20,Class discussion,academic,30
+1268,U06,2026-10-21,Work shift,work,180
+1269,U06,2026-10-21,Work shift,work,310
+1270,U06,2026-10-21,Lecture,academic,65
+1271,U06,2026-10-21,Lecture,academic,75
+1272,U06,2026-10-21,Work shift,work,200
+1273,U06,2026-10-21,Friend,social,20
+1274,U06,2026-10-22,Lecture,academic,95
+1275,U06,2026-10-22,Class discussion,academic,25
+1276,U06,2026-10-23,Work shift,work,155
+1277,U06,2026-10-23,Work meeting,work,25
+1278,U06,2026-10-23,Friend,social,35
+1279,U06,2026-10-23,Group Work,academic,30
+1280,U06,2026-10-23,Lecture,academic,90
+1281,U06,2026-10-24,Family,social,50
+1282,U06,2026-10-24,Party / group hangout,social,265
+1283,U06,2026-10-24,Friend,social,20
+1284,U06,2026-10-24,Friend,social,20
+1285,U06,2026-10-24,Family,social,80
+1286,U06,2026-10-25,Family,social,60
+1287,U06,2026-10-25,Party / group hangout,social,215
+1288,U06,2026-10-25,Family,social,90
+1289,U06,2026-10-25,Friend,social,45
+1290,U06,2026-10-26,Group Work,academic,60
+1291,U06,2026-10-26,Friend,social,25
+1292,U06,2026-10-26,Friend,social,25
+1293,U06,2026-10-26,Networking / interview,work,50
+1294,U06,2026-10-26,Family,social,40
+1295,U06,2026-10-26,Family,social,45
+1296,U06,2026-10-27,Friend,social,50
+1297,U06,2026-10-27,Family,social,30
+1298,U06,2026-10-27,Lecture,academic,175
+1299,U06,2026-10-27,Friend,social,20
+1300,U06,2026-10-27,Friend,social,25
+1301,U06,2026-10-27,Friend,social,30
+1302,U06,2026-10-27,Lecture,academic,110
+1303,U06,2026-10-28,Party / group hangout,social,75
+1304,U06,2026-10-28,Group Work,academic,90
+1305,U06,2026-10-28,Lecture,academic,85
+1306,U06,2026-10-28,Friend,social,60
+1307,U06,2026-10-28,Lecture,academic,90
+1308,U06,2026-10-28,Study group,academic,120
+1309,U06,2026-10-29,Friend,social,25
+1310,U06,2026-10-29,Lecture,academic,55
+1311,U06,2026-10-29,Study group,academic,35
+1312,U06,2026-10-29,Class discussion,academic,15
+1313,U06,2026-10-29,Class discussion,academic,25
+1314,U06,2026-10-29,Group Work,academic,115
+1315,U06,2026-10-29,Work meeting,work,40
+1316,U06,2026-10-29,Work meeting,work,30
+1317,U06,2026-10-29,Work meeting,work,25
+1318,U06,2026-10-30,Party / group hangout,social,170
+1319,U06,2026-10-30,Lecture,academic,140
+1320,U06,2026-10-31,Family,social,60
+1321,U06,2026-10-31,Work shift,work,255
+1322,U06,2026-11-01,Date,social,100
+1323,U06,2026-11-01,Family,social,70
+1324,U06,2026-11-01,Date,social,115
+1325,U06,2026-11-02,Lecture,academic,75
+1326,U06,2026-11-02,Lecture,academic,55
+1327,U06,2026-11-02,Friend,social,25
+1328,U06,2026-11-02,Party / group hangout,social,120
+1329,U06,2026-11-02,Family,social,35
+1330,U06,2026-11-02,Group Work,academic,65
+1331,U06,2026-11-02,Study group,academic,190
+1332,U06,2026-11-03,Friend,social,25
+1333,U06,2026-11-03,Lecture,academic,65
+1334,U06,2026-11-03,Group Work,academic,90
+1335,U06,2026-11-03,Friend,social,35
+1336,U06,2026-11-03,Party / group hangout,social,700
+1337,U06,2026-11-03,Party / group hangout,social,205
+1338,U06,2026-11-03,Friend,social,60
+1339,U06,2026-11-04,Group Work,academic,80
+1340,U06,2026-11-04,Work shift,work,340
+1341,U06,2026-11-04,Lecture,academic,65
+1342,U06,2026-11-04,Lecture,academic,120
+1343,U06,2026-11-04,Group Work,academic,35
+1344,U06,2026-11-04,Work meeting,work,20
+1345,U06,2026-11-04,Group Work,academic,70
+1346,U06,2026-11-05,Lecture,academic,60
+1347,U06,2026-11-05,Work shift,work,225
+1348,U06,2026-11-05,Work meeting,work,30
+1349,U06,2026-11-05,Networking / interview,work,60
+1350,U06,2026-11-06,Group Work,academic,55
+1351,U06,2026-11-06,Work shift,work,90
+1352,U06,2026-11-06,Friend,social,25
+1353,U06,2026-11-06,Work meeting,work,25
+1354,U06,2026-11-06,Group Work,academic,45
+1355,U06,2026-11-06,Friend,social,20
+1356,U06,2026-11-06,Class discussion,academic,40
+1357,U06,2026-11-06,Work shift,work,180
+1358,U06,2026-11-06,Class discussion,academic,20
+1359,U06,2026-11-06,Work shift,work,335
+1360,U06,2026-11-07,Friend,social,25
+1361,U06,2026-11-07,Family,social,80
+1362,U06,2026-11-07,Work shift,work,290
+1363,U06,2026-11-08,Friend,social,25
+1364,U06,2026-11-08,Family,social,60
+1365,U06,2026-11-08,Work shift,work,220
+1366,U06,2026-11-09,Group Work,academic,65
+1367,U06,2026-11-09,Class discussion,academic,25
+1368,U06,2026-11-09,Lecture,academic,50
+1369,U06,2026-11-09,Friend,social,30
+1370,U06,2026-11-09,Work meeting,work,60
+1371,U06,2026-11-09,Study group,academic,90
+1372,U06,2026-11-09,Family,social,70
+1373,U06,2026-11-09,Class discussion,academic,20
+1374,U06,2026-11-09,Work meeting,work,75
+1375,U06,2026-11-10,Friend,social,20
+1376,U06,2026-11-10,Class discussion,academic,10
+1377,U06,2026-11-11,Work shift,work,195
+1378,U06,2026-11-11,Friend,social,55
+1379,U06,2026-11-11,Networking / interview,work,45
+1380,U06,2026-11-11,Class discussion,academic,25
+1381,U06,2026-11-11,Class discussion,academic,15
+1382,U06,2026-11-11,Friend,social,50
+1383,U06,2026-11-11,Friend,social,30
+1384,U06,2026-11-11,Study group,academic,50
+1385,U06,2026-11-11,Class discussion,academic,25
+1386,U06,2026-11-11,Class discussion,academic,15
+1387,U06,2026-11-12,Study group,academic,95
+1388,U06,2026-11-12,Family,social,80
+1389,U06,2026-11-12,Party / group hangout,social,255
+1390,U06,2026-11-12,Class discussion,academic,15
+1391,U06,2026-11-12,Study group,academic,75
+1392,U06,2026-11-12,Class discussion,academic,15
+1393,U06,2026-11-12,Lecture,academic,90
+1394,U06,2026-11-12,Class discussion,academic,25
+1395,U06,2026-11-12,Class discussion,academic,25
+1396,U06,2026-11-13,Class discussion,academic,25
+1397,U06,2026-11-13,Lecture,academic,35
+1398,U06,2026-11-13,Party / group hangout,social,195
+1399,U06,2026-11-13,Lecture,academic,50
+1400,U06,2026-11-13,Teacher / office hours,academic,20
+1401,U06,2026-11-13,Class discussion,academic,30
+1402,U06,2026-11-14,Friend,social,30
+1403,U06,2026-11-14,Party / group hangout,social,245
+1404,U06,2026-11-15,Family,social,45
+1405,U06,2026-11-15,Study group,academic,60
+1406,U06,2026-11-16,Friend,social,40
+1407,U06,2026-11-16,Work meeting,work,40
+1408,U06,2026-11-16,Study group,academic,40
+1409,U06,2026-11-16,Friend,social,25
+1410,U06,2026-11-16,Friend,social,20
+1411,U06,2026-11-17,Friend,social,30
+1412,U06,2026-11-17,Class discussion,academic,30
+1413,U06,2026-11-17,Friend,social,45
+1414,U06,2026-11-17,Networking / interview,work,55
+1415,U06,2026-11-18,Work meeting,work,45
+1416,U06,2026-11-18,Study group,academic,50
+1417,U06,2026-11-18,Class discussion,academic,25
+1418,U06,2026-11-18,Group Work,academic,120
+1419,U06,2026-11-19,Lecture,academic,125
+1420,U06,2026-11-19,Friend,social,25
+1421,U06,2026-11-19,Lecture,academic,115
+1422,U06,2026-11-20,Study group,academic,50
+1423,U06,2026-11-20,Lecture,academic,65
+1424,U06,2026-11-20,Class discussion,academic,15
+1425,U06,2026-11-20,Friend,social,25
+1426,U06,2026-11-20,Work meeting,work,60
+1427,U06,2026-11-20,Work shift,work,85
+1428,U06,2026-11-20,Party / group hangout,social,365
+1429,U06,2026-11-20,Friend,social,20
+1430,U06,2026-11-20,Class discussion,academic,20
+1431,U06,2026-11-21,Friend,social,20
+1432,U06,2026-11-21,Date,social,130
+1433,U06,2026-11-21,Work shift,work,145
+1434,U06,2026-11-21,Work shift,work,255
+1435,U06,2026-11-22,Study group,academic,125
+1436,U07,2026-10-12,Class discussion,academic,15
+1437,U07,2026-10-12,Friend,social,40
+1438,U07,2026-10-12,Study group,academic,75
+1439,U07,2026-10-12,Class discussion,academic,10
+1440,U07,2026-10-12,Networking / interview,work,55
+1441,U07,2026-10-13,Group Work,academic,95
+1442,U07,2026-10-13,Work meeting,work,60
+1443,U07,2026-10-13,Lecture,academic,195
+1444,U07,2026-10-13,Work meeting,work,110
+1445,U07,2026-10-13,Lecture,academic,90
+1446,U07,2026-10-13,Lecture,academic,40
+1447,U07,2026-10-13,Study group,academic,60
+1448,U07,2026-10-14,Work meeting,work,25
+1449,U07,2026-10-14,Work meeting,work,15
+1450,U07,2026-10-14,Friend,social,30
+1451,U07,2026-10-14,Lecture,academic,35
+1452,U07,2026-10-14,Study group,academic,70
+1453,U07,2026-10-14,Work meeting,work,50
+1454,U07,2026-10-14,Class discussion,academic,20
+1455,U07,2026-10-14,Work shift,work,510
+1456,U07,2026-10-14,Work meeting,work,30
+1457,U07,2026-10-14,Group Work,academic,70
+1458,U07,2026-10-14,Lecture,academic,130
+1459,U07,2026-10-15,Work meeting,work,65
+1460,U07,2026-10-15,Class discussion,academic,20
+1461,U07,2026-10-15,Lecture,academic,120
+1462,U07,2026-10-15,Class discussion,academic,15
+1463,U07,2026-10-16,Friend,social,30
+1464,U07,2026-10-16,Lecture,academic,105
+1465,U07,2026-10-16,Class discussion,academic,25
+1466,U07,2026-10-16,Study group,academic,85
+1467,U07,2026-10-17,Work shift,work,165
+1468,U07,2026-10-17,Friend,social,15
+1469,U07,2026-10-17,Family,social,65
+1470,U07,2026-10-18,Friend,social,40
+1471,U07,2026-10-18,Party / group hangout,social,285
+1472,U07,2026-10-18,Family,social,35
+1473,U07,2026-10-19,Friend,social,15
+1474,U07,2026-10-19,Friend,social,30
+1475,U07,2026-10-19,Work meeting,work,50
+1476,U07,2026-10-19,Work meeting,work,40
+1477,U07,2026-10-19,Group Work,academic,40
+1478,U07,2026-10-19,Lecture,academic,55
+1479,U07,2026-10-19,Study group,academic,115
+1480,U07,2026-10-19,Networking / interview,work,60
+1481,U07,2026-10-19,Networking / interview,work,50
+1482,U07,2026-10-19,Group Work,academic,55
+1483,U07,2026-10-19,Lecture,academic,85
+1484,U07,2026-10-20,Teacher / office hours,academic,10
+1485,U07,2026-10-20,Group Work,academic,65
+1486,U07,2026-10-20,Lecture,academic,135
+1487,U07,2026-10-20,Work shift,work,160
+1488,U07,2026-10-20,Lecture,academic,80
+1489,U07,2026-10-20,Class discussion,academic,40
+1490,U07,2026-10-20,Networking / interview,work,85
+1491,U07,2026-10-20,Class discussion,academic,15
+1492,U07,2026-10-20,Work meeting,work,35
+1493,U07,2026-10-20,Work shift,work,210
+1494,U07,2026-10-21,Work meeting,work,35
+1495,U07,2026-10-21,Friend,social,70
+1496,U07,2026-10-21,Friend,social,20
+1497,U07,2026-10-21,Group Work,academic,55
+1498,U07,2026-10-21,Friend,social,20
+1499,U07,2026-10-21,Class discussion,academic,20
+1500,U07,2026-10-21,Party / group hangout,social,160
+1501,U07,2026-10-22,Work meeting,work,25
+1502,U07,2026-10-22,Teacher / office hours,academic,15
+1503,U07,2026-10-22,Class discussion,academic,30
+1504,U07,2026-10-22,Group Work,academic,105
+1505,U07,2026-10-22,Family,social,45
+1506,U07,2026-10-22,Group Work,academic,25
+1507,U07,2026-10-22,Work meeting,work,45
+1508,U07,2026-10-22,Teacher / office hours,academic,15
+1509,U07,2026-10-23,Friend,social,10
+1510,U07,2026-10-23,Class discussion,academic,15
+1511,U07,2026-10-23,Lecture,academic,130
+1512,U07,2026-10-23,Class discussion,academic,35
+1513,U07,2026-10-24,Work shift,work,320
+1514,U07,2026-10-24,Family,social,35
+1515,U07,2026-10-24,Work shift,work,230
+1516,U07,2026-10-24,Friend,social,20
+1517,U07,2026-10-25,Work shift,work,160
+1518,U07,2026-10-25,Friend,social,20
+1519,U07,2026-10-26,Friend,social,30
+1520,U07,2026-10-26,Friend,social,30
+1521,U07,2026-10-26,Networking / interview,work,55
+1522,U07,2026-10-26,Group Work,academic,55
+1523,U07,2026-10-26,Class discussion,academic,15
+1524,U07,2026-10-26,Networking / interview,work,60
+1525,U07,2026-10-26,Work shift,work,340
+1526,U07,2026-10-27,Work shift,work,185
+1527,U07,2026-10-27,Family,social,70
+1528,U07,2026-10-27,Study group,academic,65
+1529,U07,2026-10-27,Work meeting,work,40
+1530,U07,2026-10-27,Lecture,academic,195
+1531,U07,2026-10-27,Work shift,work,165
+1532,U07,2026-10-28,Work meeting,work,25
+1533,U07,2026-10-28,Work meeting,work,35
+1534,U07,2026-10-28,Class discussion,academic,20
+1535,U07,2026-10-28,Friend,social,35
+1536,U07,2026-10-28,Lecture,academic,55
+1537,U07,2026-10-28,Friend,social,20
+1538,U07,2026-10-28,Work meeting,work,55
+1539,U07,2026-10-28,Class discussion,academic,35
+1540,U07,2026-10-28,Group Work,academic,45
+1541,U07,2026-10-28,Friend,social,20
+1542,U07,2026-10-28,Class discussion,academic,20
+1543,U07,2026-10-28,Class discussion,academic,15
+1544,U07,2026-10-29,Friend,social,25
+1545,U07,2026-10-29,Teacher / office hours,academic,15
+1546,U07,2026-10-30,Lecture,academic,45
+1547,U07,2026-10-30,Work meeting,work,45
+1548,U07,2026-10-30,Class discussion,academic,35
+1549,U07,2026-10-30,Work meeting,work,75
+1550,U07,2026-10-30,Work shift,work,225
+1551,U07,2026-10-31,Party / group hangout,social,315
+1552,U07,2026-10-31,Friend,social,20
+1553,U07,2026-10-31,Friend,social,35
+1554,U07,2026-11-01,Family,social,75
+1555,U07,2026-11-01,Party / group hangout,social,95
+1556,U07,2026-11-01,Work shift,work,230
+1557,U07,2026-11-01,Friend,social,15
+1558,U07,2026-11-01,Family,social,45
+1559,U07,2026-11-01,Work shift,work,135
+1560,U07,2026-11-03,Lecture,academic,145
+1561,U07,2026-11-03,Class discussion,academic,35
+1562,U07,2026-11-03,Lecture,academic,105
+1563,U07,2026-11-03,Group Work,academic,40
+1564,U07,2026-11-03,Study group,academic,175
+1565,U07,2026-11-04,Friend,social,40
+1566,U07,2026-11-04,Teacher / office hours,academic,15
+1567,U07,2026-11-04,Friend,social,50
+1568,U07,2026-11-04,Class discussion,academic,25
+1569,U07,2026-11-04,Work meeting,work,40
+1570,U07,2026-11-04,Class discussion,academic,20
+1571,U07,2026-11-05,Group Work,academic,65
+1572,U07,2026-11-05,Class discussion,academic,20
+1573,U07,2026-11-05,Friend,social,60
+1574,U07,2026-11-05,Class discussion,academic,20
+1575,U07,2026-11-05,Group Work,academic,45
+1576,U07,2026-11-05,Work shift,work,235
+1577,U07,2026-11-06,Class discussion,academic,30
+1578,U07,2026-11-06,Lecture,academic,85
+1579,U07,2026-11-06,Lecture,academic,185
+1580,U07,2026-11-06,Lecture,academic,55
+1581,U07,2026-11-06,Family,social,30
+1582,U07,2026-11-06,Friend,social,55
+1583,U07,2026-11-06,Class discussion,academic,15
+1584,U07,2026-11-06,Class discussion,academic,25
+1585,U07,2026-11-07,Date,social,235
+1586,U07,2026-11-07,Friend,social,20
+1587,U07,2026-11-07,Work shift,work,420
+1588,U07,2026-11-07,Friend,social,30
+1589,U07,2026-11-08,Family,social,45
+1590,U07,2026-11-08,Friend,social,20
+1591,U07,2026-11-08,Study group,academic,90
+1592,U07,2026-11-09,Lecture,academic,200
+1593,U07,2026-11-09,Group Work,academic,120
+1594,U07,2026-11-09,Work meeting,work,50
+1595,U07,2026-11-09,Work meeting,work,85
+1596,U07,2026-11-09,Study group,academic,60
+1597,U07,2026-11-09,Friend,social,30
+1598,U07,2026-11-09,Networking / interview,work,65
+1599,U07,2026-11-10,Family,social,115
+1600,U07,2026-11-10,Study group,academic,70
+1601,U07,2026-11-10,Lecture,academic,55
+1602,U07,2026-11-10,Study group,academic,95
+1603,U07,2026-11-10,Study group,academic,80
+1604,U07,2026-11-11,Class discussion,academic,25
+1605,U07,2026-11-11,Study group,academic,35
+1606,U07,2026-11-11,Lecture,academic,25
+1607,U07,2026-11-11,Class discussion,academic,10
+1608,U07,2026-11-11,Work meeting,work,35
+1609,U07,2026-11-12,Lecture,academic,110
+1610,U07,2026-11-12,Lecture,academic,110
+1611,U07,2026-11-12,Class discussion,academic,10
+1612,U07,2026-11-12,Lecture,academic,140
+1613,U07,2026-11-13,Lecture,academic,115
+1614,U07,2026-11-13,Networking / interview,work,25
+1615,U07,2026-11-13,Class discussion,academic,30
+1616,U07,2026-11-13,Lecture,academic,85
+1617,U07,2026-11-13,Study group,academic,30
+1618,U07,2026-11-13,Friend,social,15
+1619,U07,2026-11-13,Friend,social,60
+1620,U07,2026-11-13,Party / group hangout,social,75
+1621,U07,2026-11-14,Friend,social,35
+1622,U07,2026-11-14,Study group,academic,70
+1623,U07,2026-11-14,Family,social,150
+1624,U07,2026-11-15,Date,social,155
+1625,U07,2026-11-15,Work shift,work,770
+1626,U07,2026-11-15,Friend,social,35
+1627,U07,2026-11-15,Family,social,80
+1628,U07,2026-11-15,Date,social,100
+1629,U07,2026-11-15,Family,social,95
+1630,U07,2026-11-15,Party / group hangout,social,115
+1631,U07,2026-11-16,Class discussion,academic,15
+1632,U07,2026-11-16,Work meeting,work,25
+1633,U07,2026-11-16,Lecture,academic,225
+1634,U07,2026-11-16,Study group,academic,120
+1635,U07,2026-11-16,Teacher / office hours,academic,20
+1636,U07,2026-11-16,Friend,social,20
+1637,U07,2026-11-17,Work meeting,work,30
+1638,U07,2026-11-17,Networking / interview,work,55
+1639,U07,2026-11-17,Friend,social,40
+1640,U07,2026-11-17,Teacher / office hours,academic,10
+1641,U07,2026-11-17,Class discussion,academic,15
+1642,U07,2026-11-17,Group Work,academic,30
+1643,U07,2026-11-17,Teacher / office hours,academic,10
+1644,U07,2026-11-17,Friend,social,25
+1645,U07,2026-11-17,Class discussion,academic,20
+1646,U07,2026-11-18,Work meeting,work,55
+1647,U07,2026-11-18,Group Work,academic,135
+1648,U07,2026-11-18,Group Work,academic,170
+1649,U07,2026-11-18,Friend,social,15
+1650,U07,2026-11-19,Work meeting,work,25
+1651,U07,2026-11-19,Friend,social,95
+1652,U07,2026-11-19,Friend,social,25
+1653,U07,2026-11-19,Lecture,academic,100
+1654,U07,2026-11-19,Friend,social,15
+1655,U07,2026-11-19,Lecture,academic,105
+1656,U07,2026-11-20,Lecture,academic,135
+1657,U07,2026-11-20,Class discussion,academic,20
+1658,U07,2026-11-20,Family,social,25
+1659,U07,2026-11-20,Lecture,academic,35
+1660,U07,2026-11-20,Family,social,110
+1661,U07,2026-11-20,Group Work,academic,70
+1662,U07,2026-11-20,Friend,social,70
+1663,U07,2026-11-20,Friend,social,30
+1664,U07,2026-11-21,Study group,academic,100
+1665,U07,2026-11-21,Family,social,55
+1666,U07,2026-11-21,Work shift,work,540
+1667,U08,2026-10-12,Class discussion,academic,15
+1668,U08,2026-10-12,Lecture,academic,110
+1669,U08,2026-10-12,Group Work,academic,75
+1670,U08,2026-10-12,Friend,social,25
+1671,U08,2026-10-12,Friend,social,35
+1672,U08,2026-10-12,Family,social,75
+1673,U08,2026-10-12,Friend,social,25
+1674,U08,2026-10-13,Lecture,academic,50
+1675,U08,2026-10-14,Teacher / office hours,academic,25
+1676,U08,2026-10-14,Friend,social,40
+1677,U08,2026-10-14,Networking / interview,work,70
+1678,U08,2026-10-14,Group Work,academic,130
+1679,U08,2026-10-14,Networking / interview,work,110
+1680,U08,2026-10-15,Class discussion,academic,20
+1681,U08,2026-10-15,Class discussion,academic,10
+1682,U08,2026-10-15,Study group,academic,60
+1683,U08,2026-10-15,Teacher / office hours,academic,15
+1684,U08,2026-10-15,Teacher / office hours,academic,10
+1685,U08,2026-10-16,Teacher / office hours,academic,20
+1686,U08,2026-10-16,Class discussion,academic,25
+1687,U08,2026-10-16,Class discussion,academic,20
+1688,U08,2026-10-16,Group Work,academic,80
+1689,U08,2026-10-16,Family,social,55
+1690,U08,2026-10-16,Lecture,academic,105
+1691,U08,2026-10-17,Family,social,60
+1692,U08,2026-10-17,Party / group hangout,social,195
+1693,U08,2026-10-17,Friend,social,70
+1694,U08,2026-10-18,Friend,social,25
+1695,U08,2026-10-18,Family,social,30
+1696,U08,2026-10-18,Friend,social,80
+1697,U08,2026-10-19,Lecture,academic,90
+1698,U08,2026-10-19,Lecture,academic,90
+1699,U08,2026-10-19,Class discussion,academic,10
+1700,U08,2026-10-19,Class discussion,academic,20
+1701,U08,2026-10-19,Study group,academic,60
+1702,U08,2026-10-19,Networking / interview,work,50
+1703,U08,2026-10-19,Lecture,academic,75
+1704,U08,2026-10-19,Lecture,academic,125
+1705,U08,2026-10-19,Lecture,academic,80
+1706,U08,2026-10-19,Class discussion,academic,10
+1707,U08,2026-10-20,Study group,academic,65
+1708,U08,2026-10-20,Group Work,academic,70
+1709,U08,2026-10-20,Class discussion,academic,20
+1710,U08,2026-10-20,Friend,social,25
+1711,U08,2026-10-20,Study group,academic,100
+1712,U08,2026-10-20,Family,social,55
+1713,U08,2026-10-20,Class discussion,academic,15
+1714,U08,2026-10-21,Class discussion,academic,20
+1715,U08,2026-10-21,Class discussion,academic,25
+1716,U08,2026-10-21,Lecture,academic,80
+1717,U08,2026-10-21,Lecture,academic,30
+1718,U08,2026-10-22,Class discussion,academic,30
+1719,U08,2026-10-22,Lecture,academic,55
+1720,U08,2026-10-23,Lecture,academic,55
+1721,U08,2026-10-23,Party / group hangout,social,65
+1722,U08,2026-10-23,Lecture,academic,125
+1723,U08,2026-10-23,Teacher / office hours,academic,10
+1724,U08,2026-10-23,Networking / interview,work,40
+1725,U08,2026-10-24,Family,social,75
+1726,U08,2026-10-24,Friend,social,15
+1727,U08,2026-10-24,Friend,social,20
+1728,U08,2026-10-24,Party / group hangout,social,195
+1729,U08,2026-10-24,Family,social,55
+1730,U08,2026-10-24,Friend,social,30
+1731,U08,2026-10-25,Date,social,195
+1732,U08,2026-10-25,Friend,social,20
+1733,U08,2026-10-25,Friend,social,80
+1734,U08,2026-10-25,Party / group hangout,social,105
+1735,U08,2026-10-26,Lecture,academic,105
+1736,U08,2026-10-26,Lecture,academic,185
+1737,U08,2026-10-26,Study group,academic,55
+1738,U08,2026-10-26,Study group,academic,60
+1739,U08,2026-10-26,Lecture,academic,145
+1740,U08,2026-10-26,Group Work,academic,75
+1741,U08,2026-10-26,Class discussion,academic,10
+1742,U08,2026-10-26,Lecture,academic,130
+1743,U08,2026-10-26,Lecture,academic,25
+1744,U08,2026-10-26,Lecture,academic,100
+1745,U08,2026-10-26,Friend,social,20
+1746,U08,2026-10-26,Study group,academic,135
+1747,U08,2026-10-27,Group Work,academic,75
+1748,U08,2026-10-27,Lecture,academic,115
+1749,U08,2026-10-27,Class discussion,academic,15
+1750,U08,2026-10-27,Group Work,academic,70
+1751,U08,2026-10-27,Friend,social,20
+1752,U08,2026-10-27,Group Work,academic,90
+1753,U08,2026-10-28,Lecture,academic,110
+1754,U08,2026-10-28,Study group,academic,75
+1755,U08,2026-10-28,Class discussion,academic,20
+1756,U08,2026-10-28,Lecture,academic,100
+1757,U08,2026-10-28,Lecture,academic,95
+1758,U08,2026-10-28,Group Work,academic,30
+1759,U08,2026-10-28,Party / group hangout,social,250
+1760,U08,2026-10-29,Group Work,academic,55
+1761,U08,2026-10-29,Party / group hangout,social,180
+1762,U08,2026-10-29,Lecture,academic,115
+1763,U08,2026-10-29,Teacher / office hours,academic,10
+1764,U08,2026-10-29,Lecture,academic,165
+1765,U08,2026-10-29,Class discussion,academic,20
+1766,U08,2026-10-29,Class discussion,academic,20
+1767,U08,2026-10-29,Study group,academic,95
+1768,U08,2026-10-29,Group Work,academic,30
+1769,U08,2026-10-30,Friend,social,25
+1770,U08,2026-10-30,Party / group hangout,social,165
+1771,U08,2026-10-30,Lecture,academic,100
+1772,U08,2026-10-30,Friend,social,35
+1773,U08,2026-10-30,Group Work,academic,60
+1774,U08,2026-10-30,Group Work,academic,75
+1775,U08,2026-10-31,Study group,academic,170
+1776,U08,2026-10-31,Friend,social,20
+1777,U08,2026-10-31,Friend,social,30
+1778,U08,2026-10-31,Party / group hangout,social,105
+1779,U08,2026-10-31,Family,social,55
+1780,U08,2026-10-31,Friend,social,20
+1781,U08,2026-11-01,Family,social,35
+1782,U08,2026-11-01,Family,social,40
+1783,U08,2026-11-02,Study group,academic,185
+1784,U08,2026-11-02,Lecture,academic,160
+1785,U08,2026-11-03,Class discussion,academic,20
+1786,U08,2026-11-03,Teacher / office hours,academic,25
+1787,U08,2026-11-03,Group Work,academic,105
+1788,U08,2026-11-03,Group Work,academic,55
+1789,U08,2026-11-03,Friend,social,25
+1790,U08,2026-11-04,Lecture,academic,145
+1791,U08,2026-11-04,Lecture,academic,100
+1792,U08,2026-11-04,Lecture,academic,100
+1793,U08,2026-11-04,Group Work,academic,45
+1794,U08,2026-11-05,Class discussion,academic,30
+1795,U08,2026-11-05,Lecture,academic,135
+1796,U08,2026-11-05,Lecture,academic,45
+1797,U08,2026-11-05,Teacher / office hours,academic,10
+1798,U08,2026-11-05,Group Work,academic,80
+1799,U08,2026-11-05,Family,social,40
+1800,U08,2026-11-05,Study group,academic,60
+1801,U08,2026-11-05,Friend,social,40
+1802,U08,2026-11-06,Friend,social,25
+1803,U08,2026-11-06,Friend,social,30
+1804,U08,2026-11-06,Friend,social,15
+1805,U08,2026-11-06,Lecture,academic,190
+1806,U08,2026-11-06,Lecture,academic,115
+1807,U08,2026-11-06,Teacher / office hours,academic,20
+1808,U08,2026-11-07,Party / group hangout,social,125
+1809,U08,2026-11-07,Friend,social,15
+1810,U08,2026-11-07,Friend,social,20
+1811,U08,2026-11-07,Party / group hangout,social,105
+1812,U08,2026-11-08,Friend,social,40
+1813,U08,2026-11-08,Party / group hangout,social,300
+1814,U08,2026-11-08,Family,social,35
+1815,U08,2026-11-09,Lecture,academic,135
+1816,U08,2026-11-09,Group Work,academic,95
+1817,U08,2026-11-09,Friend,social,70
+1818,U08,2026-11-09,Lecture,academic,70
+1819,U08,2026-11-09,Friend,social,30
+1820,U08,2026-11-10,Friend,social,30
+1821,U08,2026-11-10,Lecture,academic,50
+1822,U08,2026-11-10,Group Work,academic,80
+1823,U08,2026-11-10,Study group,academic,155
+1824,U08,2026-11-11,Friend,social,35
+1825,U08,2026-11-11,Class discussion,academic,30
+1826,U08,2026-11-11,Study group,academic,80
+1827,U08,2026-11-11,Friend,social,15
+1828,U08,2026-11-11,Friend,social,30
+1829,U08,2026-11-11,Family,social,35
+1830,U08,2026-11-12,Party / group hangout,social,300
+1831,U08,2026-11-12,Lecture,academic,170
+1832,U08,2026-11-12,Lecture,academic,85
+1833,U08,2026-11-12,Class discussion,academic,15
+1834,U08,2026-11-12,Lecture,academic,105
+1835,U08,2026-11-12,Study group,academic,115
+1836,U08,2026-11-13,Class discussion,academic,25
+1837,U08,2026-11-13,Friend,social,70
+1838,U08,2026-11-13,Study group,academic,75
+1839,U08,2026-11-13,Friend,social,20
+1840,U08,2026-11-13,Study group,academic,65
+1841,U08,2026-11-14,Friend,social,35
+1842,U08,2026-11-14,Family,social,75
+1843,U08,2026-11-14,Friend,social,25
+1844,U08,2026-11-14,Friend,social,25
+1845,U08,2026-11-15,Party / group hangout,social,190
+1846,U08,2026-11-15,Family,social,50
+1847,U08,2026-11-15,Family,social,55
+1848,U08,2026-11-15,Family,social,95
+1849,U08,2026-11-15,Date,social,180
+1850,U08,2026-11-15,Friend,social,45
+1851,U08,2026-11-15,Friend,social,25
+1852,U08,2026-11-16,Networking / interview,work,70
+1853,U08,2026-11-16,Friend,social,15
+1854,U08,2026-11-16,Friend,social,25
+1855,U08,2026-11-16,Party / group hangout,social,70
+1856,U08,2026-11-16,Study group,academic,145
+1857,U08,2026-11-16,Group Work,academic,140
+1858,U08,2026-11-17,Group Work,academic,35
+1859,U08,2026-11-17,Lecture,academic,130
+1860,U08,2026-11-17,Group Work,academic,45
+1861,U08,2026-11-17,Lecture,academic,115
+1862,U08,2026-11-17,Group Work,academic,65
+1863,U08,2026-11-17,Friend,social,15
+1864,U08,2026-11-17,Study group,academic,60
+1865,U08,2026-11-17,Family,social,155
+1866,U08,2026-11-17,Class discussion,academic,20
+1867,U08,2026-11-17,Class discussion,academic,20
+1868,U08,2026-11-18,Teacher / office hours,academic,10
+1869,U08,2026-11-18,Lecture,academic,105
+1870,U08,2026-11-18,Study group,academic,70
+1871,U08,2026-11-18,Lecture,academic,60
+1872,U08,2026-11-18,Friend,social,30
+1873,U08,2026-11-18,Lecture,academic,80
+1874,U08,2026-11-18,Friend,social,25
+1875,U08,2026-11-18,Friend,social,30
+1876,U08,2026-11-18,Friend,social,30
+1877,U08,2026-11-18,Class discussion,academic,10
+1878,U08,2026-11-18,Class discussion,academic,10
+1879,U08,2026-11-19,Networking / interview,work,30
+1880,U08,2026-11-19,Friend,social,35
+1881,U08,2026-11-19,Group Work,academic,35
+1882,U08,2026-11-19,Lecture,academic,155
+1883,U08,2026-11-19,Friend,social,25
+1884,U08,2026-11-19,Friend,social,25
+1885,U08,2026-11-20,Lecture,academic,80
+1886,U08,2026-11-21,Party / group hangout,social,115
+1887,U08,2026-11-21,Party / group hangout,social,160
+1888,U08,2026-11-21,Family,social,45
+1889,U08,2026-11-21,Friend,social,25
+1890,U08,2026-11-21,Friend,social,25
+1891,U08,2026-11-22,Family,social,40
+1892,U08,2026-11-22,Friend,social,50
+1893,U08,2026-11-22,Date,social,150
+1894,U08,2026-11-22,Friend,social,50
+1895,U09,2026-10-12,Friend,social,25
+1896,U09,2026-10-12,Class discussion,academic,15
+1897,U09,2026-10-12,Work meeting,work,35
+1898,U09,2026-10-12,Networking / interview,work,40
+1899,U09,2026-10-12,Class discussion,academic,20
+1900,U09,2026-10-12,Group Work,academic,40
+1901,U09,2026-10-12,Lecture,academic,45
+1902,U09,2026-10-12,Family,social,140
+1903,U09,2026-10-12,Networking / interview,work,40
+1904,U09,2026-10-12,Class discussion,academic,15
+1905,U09,2026-10-12,Family,social,75
+1906,U09,2026-10-12,Group Work,academic,50
+1907,U09,2026-10-13,Work shift,work,175
+1908,U09,2026-10-13,Lecture,academic,200
+1909,U09,2026-10-13,Family,social,40
+1910,U09,2026-10-13,Class discussion,academic,25
+1911,U09,2026-10-13,Class discussion,academic,30
+1912,U09,2026-10-14,Lecture,academic,60
+1913,U09,2026-10-14,Group Work,academic,60
+1914,U09,2026-10-14,Class discussion,academic,15
+1915,U09,2026-10-14,Lecture,academic,50
+1916,U09,2026-10-14,Lecture,academic,180
+1917,U09,2026-10-15,Lecture,academic,205
+1918,U09,2026-10-15,Lecture,academic,40
+1919,U09,2026-10-15,Work meeting,work,55
+1920,U09,2026-10-15,Family,social,30
+1921,U09,2026-10-15,Group Work,academic,25
+1922,U09,2026-10-15,Study group,academic,100
+1923,U09,2026-10-16,Friend,social,50
+1924,U09,2026-10-16,Teacher / office hours,academic,15
+1925,U09,2026-10-16,Work meeting,work,70
+1926,U09,2026-10-16,Work shift,work,230
+1927,U09,2026-10-16,Group Work,academic,50
+1928,U09,2026-10-17,Party / group hangout,social,135
+1929,U09,2026-10-17,Family,social,65
+1930,U09,2026-10-17,Party / group hangout,social,240
+1931,U09,2026-10-18,Work shift,work,215
+1932,U09,2026-10-18,Family,social,40
+1933,U09,2026-10-18,Family,social,65
+1934,U09,2026-10-18,Work shift,work,230
+1935,U09,2026-10-19,Lecture,academic,160
+1936,U09,2026-10-19,Friend,social,35
+1937,U09,2026-10-19,Friend,social,120
+1938,U09,2026-10-19,Teacher / office hours,academic,20
+1939,U09,2026-10-19,Group Work,academic,90
+1940,U09,2026-10-19,Lecture,academic,110
+1941,U09,2026-10-19,Lecture,academic,90
+1942,U09,2026-10-19,Study group,academic,235
+1943,U09,2026-10-20,Class discussion,academic,20
+1944,U09,2026-10-20,Friend,social,40
+1945,U09,2026-10-20,Group Work,academic,80
+1946,U09,2026-10-20,Family,social,35
+1947,U09,2026-10-20,Group Work,academic,50
+1948,U09,2026-10-20,Family,social,110
+1949,U09,2026-10-21,Lecture,academic,110
+1950,U09,2026-10-21,Friend,social,15
+1951,U09,2026-10-21,Group Work,academic,30
+1952,U09,2026-10-21,Lecture,academic,85
+1953,U09,2026-10-21,Study group,academic,85
+1954,U09,2026-10-21,Class discussion,academic,35
+1955,U09,2026-10-21,Group Work,academic,85
+1956,U09,2026-10-21,Study group,academic,70
+1957,U09,2026-10-21,Lecture,academic,50
+1958,U09,2026-10-22,Class discussion,academic,15
+1959,U09,2026-10-22,Lecture,academic,65
+1960,U09,2026-10-22,Family,social,45
+1961,U09,2026-10-22,Lecture,academic,110
+1962,U09,2026-10-22,Friend,social,30
+1963,U09,2026-10-22,Class discussion,academic,25
+1964,U09,2026-10-22,Group Work,academic,30
+1965,U09,2026-10-22,Networking / interview,work,65
+1966,U09,2026-10-22,Class discussion,academic,25
+1967,U09,2026-10-22,Group Work,academic,30
+1968,U09,2026-10-23,Friend,social,15
+1969,U09,2026-10-23,Group Work,academic,35
+1970,U09,2026-10-23,Family,social,50
+1971,U09,2026-10-23,Work shift,work,120
+1972,U09,2026-10-23,Lecture,academic,95
+1973,U09,2026-10-23,Party / group hangout,social,225
+1974,U09,2026-10-23,Lecture,academic,135
+1975,U09,2026-10-23,Class discussion,academic,35
+1976,U09,2026-10-24,Family,social,25
+1977,U09,2026-10-24,Friend,social,15
+1978,U09,2026-10-25,Friend,social,35
+1979,U09,2026-10-25,Party / group hangout,social,180
+1980,U09,2026-10-25,Friend,social,25
+1981,U09,2026-10-26,Friend,social,20
+1982,U09,2026-10-26,Lecture,academic,170
+1983,U09,2026-10-26,Group Work,academic,50
+1984,U09,2026-10-26,Networking / interview,work,50
+1985,U09,2026-10-27,Lecture,academic,325
+1986,U09,2026-10-27,Study group,academic,65
+1987,U09,2026-10-27,Work meeting,work,35
+1988,U09,2026-10-27,Class discussion,academic,15
+1989,U09,2026-10-27,Teacher / office hours,academic,15
+1990,U09,2026-10-27,Work meeting,work,30
+1991,U09,2026-10-28,Group Work,academic,55
+1992,U09,2026-10-28,Group Work,academic,50
+1993,U09,2026-10-28,Work meeting,work,50
+1994,U09,2026-10-29,Class discussion,academic,20
+1995,U09,2026-10-29,Friend,social,25
+1996,U09,2026-10-29,Class discussion,academic,30
+1997,U09,2026-10-29,Friend,social,30
+1998,U09,2026-10-29,Family,social,15
+1999,U09,2026-10-30,Group Work,academic,60
+2000,U09,2026-10-30,Lecture,academic,80
+2001,U09,2026-10-30,Teacher / office hours,academic,10
+2002,U09,2026-10-30,Lecture,academic,95
+2003,U09,2026-10-30,Lecture,academic,45
+2004,U09,2026-10-30,Friend,social,45
+2005,U09,2026-10-30,Group Work,academic,45
+2006,U09,2026-10-30,Lecture,academic,80
+2007,U09,2026-10-31,Family,social,30
+2008,U09,2026-10-31,Family,social,35
+2009,U09,2026-10-31,Friend,social,20
+2010,U09,2026-10-31,Work shift,work,85
+2011,U09,2026-10-31,Party / group hangout,social,250
+2012,U09,2026-10-31,Party / group hangout,social,245
+2013,U09,2026-10-31,Family,social,25
+2014,U09,2026-10-31,Study group,academic,125
+2015,U09,2026-11-01,Family,social,35
+2016,U09,2026-11-01,Family,social,45
+2017,U09,2026-11-01,Party / group hangout,social,170
+2018,U09,2026-11-01,Party / group hangout,social,195
+2019,U09,2026-11-01,Work shift,work,675
+2020,U09,2026-11-01,Friend,social,30
+2021,U09,2026-11-02,Group Work,academic,110
+2022,U09,2026-11-02,Friend,social,40
+2023,U09,2026-11-02,Teacher / office hours,academic,30
+2024,U09,2026-11-02,Study group,academic,75
+2025,U09,2026-11-02,Lecture,academic,45
+2026,U09,2026-11-02,Class discussion,academic,15
+2027,U09,2026-11-02,Lecture,academic,130
+2028,U09,2026-11-02,Friend,social,50
+2029,U09,2026-11-02,Group Work,academic,40
+2030,U09,2026-11-03,Class discussion,academic,35
+2031,U09,2026-11-03,Friend,social,40
+2032,U09,2026-11-03,Work meeting,work,35
+2033,U09,2026-11-03,Group Work,academic,75
+2034,U09,2026-11-03,Networking / interview,work,65
+2035,U09,2026-11-03,Group Work,academic,110
+2036,U09,2026-11-03,Lecture,academic,55
+2037,U09,2026-11-03,Lecture,academic,85
+2038,U09,2026-11-04,Work meeting,work,20
+2039,U09,2026-11-04,Lecture,academic,170
+2040,U09,2026-11-04,Family,social,80
+2041,U09,2026-11-04,Friend,social,70
+2042,U09,2026-11-04,Family,social,125
+2043,U09,2026-11-04,Class discussion,academic,20
+2044,U09,2026-11-04,Lecture,academic,65
+2045,U09,2026-11-04,Friend,social,55
+2046,U09,2026-11-05,Study group,academic,160
+2047,U09,2026-11-05,Friend,social,25
+2048,U09,2026-11-05,Work meeting,work,30
+2049,U09,2026-11-05,Work meeting,work,60
+2050,U09,2026-11-05,Class discussion,academic,20
+2051,U09,2026-11-05,Group Work,academic,30
+2052,U09,2026-11-06,Work meeting,work,35
+2053,U09,2026-11-06,Lecture,academic,130
+2054,U09,2026-11-06,Lecture,academic,120
+2055,U09,2026-11-06,Friend,social,110
+2056,U09,2026-11-06,Work meeting,work,60
+2057,U09,2026-11-06,Group Work,academic,70
+2058,U09,2026-11-06,Group Work,academic,50
+2059,U09,2026-11-06,Class discussion,academic,25
+2060,U09,2026-11-06,Friend,social,35
+2061,U09,2026-11-06,Lecture,academic,90
+2062,U09,2026-11-07,Date,social,140
+2063,U09,2026-11-07,Party / group hangout,social,75
+2064,U09,2026-11-08,Family,social,175
+2065,U09,2026-11-08,Friend,social,40
+2066,U09,2026-11-09,Lecture,academic,55
+2067,U09,2026-11-09,Lecture,academic,85
+2068,U09,2026-11-09,Teacher / office hours,academic,15
+2069,U09,2026-11-09,Group Work,academic,155
+2070,U09,2026-11-09,Work meeting,work,75
+2071,U09,2026-11-09,Friend,social,25
+2072,U09,2026-11-09,Friend,social,25
+2073,U09,2026-11-09,Class discussion,academic,20
+2074,U09,2026-11-10,Family,social,55
+2075,U09,2026-11-10,Friend,social,35
+2076,U09,2026-11-10,Group Work,academic,40
+2077,U09,2026-11-10,Lecture,academic,110
+2078,U09,2026-11-10,Study group,academic,40
+2079,U09,2026-11-10,Study group,academic,80
+2080,U09,2026-11-11,Class discussion,academic,25
+2081,U09,2026-11-11,Family,social,80
+2082,U09,2026-11-11,Family,social,30
+2083,U09,2026-11-11,Class discussion,academic,20
+2084,U09,2026-11-11,Class discussion,academic,15
+2085,U09,2026-11-11,Class discussion,academic,20
+2086,U09,2026-11-12,Study group,academic,130
+2087,U09,2026-11-12,Family,social,45
+2088,U09,2026-11-12,Party / group hangout,social,145
+2089,U09,2026-11-12,Teacher / office hours,academic,35
+2090,U09,2026-11-12,Friend,social,25
+2091,U09,2026-11-13,Lecture,academic,55
+2092,U09,2026-11-13,Study group,academic,75
+2093,U09,2026-11-13,Study group,academic,185
+2094,U09,2026-11-13,Friend,social,20
+2095,U09,2026-11-13,Study group,academic,135
+2096,U09,2026-11-14,Family,social,45
+2097,U09,2026-11-14,Date,social,165
+2098,U09,2026-11-14,Party / group hangout,social,115
+2099,U09,2026-11-15,Work shift,work,435
+2100,U09,2026-11-16,Work meeting,work,40
+2101,U09,2026-11-16,Friend,social,40
+2102,U09,2026-11-16,Work meeting,work,65
+2103,U09,2026-11-16,Work meeting,work,40
+2104,U09,2026-11-16,Work shift,work,255
+2105,U09,2026-11-16,Class discussion,academic,10
+2106,U09,2026-11-16,Lecture,academic,90
+2107,U09,2026-11-16,Lecture,academic,100
+2108,U09,2026-11-17,Friend,social,25
+2109,U09,2026-11-17,Networking / interview,work,50
+2110,U09,2026-11-17,Work meeting,work,40
+2111,U09,2026-11-17,Family,social,45
+2112,U09,2026-11-17,Study group,academic,120
+2113,U09,2026-11-17,Class discussion,academic,25
+2114,U09,2026-11-18,Work shift,work,440
+2115,U09,2026-11-18,Friend,social,50
+2116,U09,2026-11-18,Networking / interview,work,50
+2117,U09,2026-11-18,Teacher / office hours,academic,30
+2118,U09,2026-11-18,Work shift,work,480
+2119,U09,2026-11-19,Family,social,35
+2120,U09,2026-11-19,Class discussion,academic,10
+2121,U09,2026-11-19,Class discussion,academic,20
+2122,U09,2026-11-19,Work meeting,work,55
+2123,U09,2026-11-19,Friend,social,10
+2124,U09,2026-11-20,Group Work,academic,35
+2125,U09,2026-11-20,Work meeting,work,100
+2126,U09,2026-11-20,Lecture,academic,95
+2127,U09,2026-11-20,Study group,academic,65
+2128,U09,2026-11-21,Family,social,40
+2129,U09,2026-11-21,Party / group hangout,social,240
+2130,U09,2026-11-21,Friend,social,40
+2131,U09,2026-11-21,Friend,social,40
+2132,U09,2026-11-21,Study group,academic,85
+2133,U09,2026-11-21,Family,social,45
+2134,U09,2026-11-22,Party / group hangout,social,75
+2135,U09,2026-11-22,Friend,social,30
+2136,U09,2026-11-22,Party / group hangout,social,140
+2137,U10,2026-10-12,Teacher / office hours,academic,15
+2138,U10,2026-10-12,Lecture,academic,55
+2139,U10,2026-10-12,Friend,social,25
+2140,U10,2026-10-12,Class discussion,academic,30
+2141,U10,2026-10-12,Group Work,academic,50
+2142,U10,2026-10-12,Lecture,academic,85
+2143,U10,2026-10-13,Work shift,work,460
+2144,U10,2026-10-13,Work shift,work,430
+2145,U10,2026-10-13,Lecture,academic,155
+2146,U10,2026-10-14,Friend,social,35
+2147,U10,2026-10-14,Work meeting,work,25
+2148,U10,2026-10-14,Work meeting,work,40
+2149,U10,2026-10-14,Class discussion,academic,35
+2150,U10,2026-10-14,Friend,social,15
+2151,U10,2026-10-14,Lecture,academic,95
+2152,U10,2026-10-14,Networking / interview,work,50
+2153,U10,2026-10-14,Teacher / office hours,academic,10
+2154,U10,2026-10-14,Class discussion,academic,60
+2155,U10,2026-10-15,Friend,social,20
+2156,U10,2026-10-15,Family,social,60
+2157,U10,2026-10-15,Family,social,45
+2158,U10,2026-10-15,Work shift,work,285
+2159,U10,2026-10-15,Group Work,academic,90
+2160,U10,2026-10-16,Lecture,academic,30
+2161,U10,2026-10-16,Lecture,academic,45
+2162,U10,2026-10-16,Teacher / office hours,academic,25
+2163,U10,2026-10-16,Study group,academic,110
+2164,U10,2026-10-16,Friend,social,25
+2165,U10,2026-10-16,Friend,social,40
+2166,U10,2026-10-16,Family,social,35
+2167,U10,2026-10-16,Lecture,academic,40
+2168,U10,2026-10-16,Study group,academic,220
+2169,U10,2026-10-17,Friend,social,40
+2170,U10,2026-10-17,Friend,social,40
+2171,U10,2026-10-17,Friend,social,25
+2172,U10,2026-10-17,Study group,academic,55
+2173,U10,2026-10-17,Work shift,work,275
+2174,U10,2026-10-17,Study group,academic,75
+2175,U10,2026-10-18,Study group,academic,85
+2176,U10,2026-10-18,Family,social,40
+2177,U10,2026-10-18,Work shift,work,275
+2178,U10,2026-10-18,Family,social,55
+2179,U10,2026-10-18,Friend,social,25
+2180,U10,2026-10-19,Teacher / office hours,academic,25
+2181,U10,2026-10-19,Class discussion,academic,10
+2182,U10,2026-10-19,Friend,social,25
+2183,U10,2026-10-19,Class discussion,academic,30
+2184,U10,2026-10-20,Friend,social,25
+2185,U10,2026-10-20,Work meeting,work,25
+2186,U10,2026-10-20,Family,social,40
+2187,U10,2026-10-21,Lecture,academic,140
+2188,U10,2026-10-21,Friend,social,25
+2189,U10,2026-10-21,Friend,social,30
+2190,U10,2026-10-21,Teacher / office hours,academic,15
+2191,U10,2026-10-21,Lecture,academic,70
+2192,U10,2026-10-21,Work shift,work,210
+2193,U10,2026-10-21,Friend,social,55
+2194,U10,2026-10-21,Networking / interview,work,105
+2195,U10,2026-10-21,Friend,social,10
+2196,U10,2026-10-22,Friend,social,15
+2197,U10,2026-10-22,Lecture,academic,50
+2198,U10,2026-10-22,Lecture,academic,110
+2199,U10,2026-10-22,Friend,social,55
+2200,U10,2026-10-22,Friend,social,55
+2201,U10,2026-10-22,Class discussion,academic,20
+2202,U10,2026-10-22,Friend,social,35
+2203,U10,2026-10-22,Work meeting,work,40
+2204,U10,2026-10-22,Lecture,academic,100
+2205,U10,2026-10-23,Teacher / office hours,academic,30
+2206,U10,2026-10-23,Networking / interview,work,110
+2207,U10,2026-10-23,Work meeting,work,35
+2208,U10,2026-10-23,Group Work,academic,40
+2209,U10,2026-10-23,Work shift,work,185
+2210,U10,2026-10-23,Work shift,work,250
+2211,U10,2026-10-24,Party / group hangout,social,115
+2212,U10,2026-10-24,Friend,social,50
+2213,U10,2026-10-25,Work shift,work,135
+2214,U10,2026-10-26,Work meeting,work,40
+2215,U10,2026-10-26,Work meeting,work,55
+2216,U10,2026-10-26,Lecture,academic,60
+2217,U10,2026-10-26,Group Work,academic,100
+2218,U10,2026-10-27,Class discussion,academic,20
+2219,U10,2026-10-27,Study group,academic,190
+2220,U10,2026-10-27,Class discussion,academic,25
+2221,U10,2026-10-27,Friend,social,30
+2222,U10,2026-10-27,Lecture,academic,85
+2223,U10,2026-10-28,Lecture,academic,65
+2224,U10,2026-10-28,Work meeting,work,40
+2225,U10,2026-10-28,Work meeting,work,15
+2226,U10,2026-10-28,Friend,social,25
+2227,U10,2026-10-28,Study group,academic,85
+2228,U10,2026-10-28,Study group,academic,85
+2229,U10,2026-10-29,Lecture,academic,85
+2230,U10,2026-10-29,Teacher / office hours,academic,15
+2231,U10,2026-10-29,Party / group hangout,social,160
+2232,U10,2026-10-29,Class discussion,academic,15
+2233,U10,2026-10-30,Group Work,academic,80
+2234,U10,2026-10-30,Friend,social,100
+2235,U10,2026-10-30,Networking / interview,work,105
+2236,U10,2026-10-30,Friend,social,15
+2237,U10,2026-10-30,Study group,academic,190
+2238,U10,2026-10-30,Group Work,academic,30
+2239,U10,2026-10-31,Friend,social,30
+2240,U10,2026-10-31,Party / group hangout,social,135
+2241,U10,2026-10-31,Date,social,180
+2242,U10,2026-10-31,Family,social,45
+2243,U10,2026-10-31,Study group,academic,50
+2244,U10,2026-11-01,Friend,social,30
+2245,U10,2026-11-01,Family,social,25
+2246,U10,2026-11-01,Work shift,work,245
+2247,U10,2026-11-02,Party / group hangout,social,160
+2248,U10,2026-11-02,Class discussion,academic,15
+2249,U10,2026-11-02,Lecture,academic,80
+2250,U10,2026-11-02,Group Work,academic,30
+2251,U10,2026-11-02,Friend,social,25
+2252,U10,2026-11-02,Friend,social,25
+2253,U10,2026-11-02,Class discussion,academic,25
+2254,U10,2026-11-02,Class discussion,academic,20
+2255,U10,2026-11-03,Class discussion,academic,20
+2256,U10,2026-11-03,Work meeting,work,35
+2257,U10,2026-11-03,Class discussion,academic,30
+2258,U10,2026-11-03,Work shift,work,210
+2259,U10,2026-11-03,Study group,academic,130
+2260,U10,2026-11-04,Class discussion,academic,30
+2261,U10,2026-11-04,Teacher / office hours,academic,15
+2262,U10,2026-11-04,Friend,social,15
+2263,U10,2026-11-04,Friend,social,50
+2264,U10,2026-11-04,Group Work,academic,150
+2265,U10,2026-11-05,Teacher / office hours,academic,45
+2266,U10,2026-11-06,Group Work,academic,65
+2267,U10,2026-11-06,Lecture,academic,145
+2268,U10,2026-11-06,Friend,social,35
+2269,U10,2026-11-07,Family,social,75
+2270,U10,2026-11-07,Family,social,70
+2271,U10,2026-11-08,Family,social,35
+2272,U10,2026-11-08,Family,social,50
+2273,U10,2026-11-08,Friend,social,45
+2274,U10,2026-11-09,Study group,academic,105
+2275,U10,2026-11-09,Work shift,work,305
+2276,U10,2026-11-09,Group Work,academic,180
+2277,U10,2026-11-09,Work shift,work,395
+2278,U10,2026-11-09,Class discussion,academic,30
+2279,U10,2026-11-09,Work meeting,work,30
+2280,U10,2026-11-09,Work shift,work,215
+2281,U10,2026-11-09,Study group,academic,50
+2282,U10,2026-11-10,Class discussion,academic,35
+2283,U10,2026-11-10,Study group,academic,70
+2284,U10,2026-11-10,Friend,social,20
+2285,U10,2026-11-10,Work shift,work,330
+2286,U10,2026-11-10,Lecture,academic,105
+2287,U10,2026-11-10,Work meeting,work,50
+2288,U10,2026-11-11,Group Work,academic,70
+2289,U10,2026-11-11,Study group,academic,105
+2290,U10,2026-11-11,Friend,social,40
+2291,U10,2026-11-11,Lecture,academic,90
+2292,U10,2026-11-11,Study group,academic,120
+2293,U10,2026-11-11,Work meeting,work,40
+2294,U10,2026-11-11,Friend,social,35
+2295,U10,2026-11-12,Study group,academic,60
+2296,U10,2026-11-13,Teacher / office hours,academic,15
+2297,U10,2026-11-13,Work meeting,work,30
+2298,U10,2026-11-13,Work meeting,work,45
+2299,U10,2026-11-13,Work shift,work,330
+2300,U10,2026-11-14,Family,social,45
+2301,U10,2026-11-14,Family,social,30
+2302,U10,2026-11-15,Friend,social,25
+2303,U10,2026-11-15,Friend,social,40
+2304,U10,2026-11-15,Friend,social,30
+2305,U10,2026-11-15,Friend,social,45
+2306,U10,2026-11-15,Work shift,work,160
+2307,U10,2026-11-15,Friend,social,35
+2308,U10,2026-11-15,Work shift,work,145
+2309,U10,2026-11-16,Lecture,academic,60
+2310,U10,2026-11-16,Friend,social,70
+2311,U10,2026-11-16,Class discussion,academic,20
+2312,U10,2026-11-16,Study group,academic,105
+2313,U10,2026-11-16,Study group,academic,130
+2314,U10,2026-11-16,Friend,social,25
+2315,U10,2026-11-16,Work meeting,work,20
+2316,U10,2026-11-16,Class discussion,academic,15
+2317,U10,2026-11-16,Friend,social,25
+2318,U10,2026-11-16,Class discussion,academic,25
+2319,U10,2026-11-16,Group Work,academic,150
+2320,U10,2026-11-17,Study group,academic,325
+2321,U10,2026-11-17,Group Work,academic,165
+2322,U10,2026-11-17,Group Work,academic,75
+2323,U10,2026-11-17,Teacher / office hours,academic,10
+2324,U10,2026-11-17,Lecture,academic,145
+2325,U10,2026-11-17,Lecture,academic,80
+2326,U10,2026-11-17,Lecture,academic,110
+2327,U10,2026-11-17,Lecture,academic,185
+2328,U10,2026-11-18,Work meeting,work,50
+2329,U10,2026-11-18,Class discussion,academic,30
+2330,U10,2026-11-18,Friend,social,35
+2331,U10,2026-11-18,Teacher / office hours,academic,15
+2332,U10,2026-11-18,Lecture,academic,100
+2333,U10,2026-11-18,Family,social,15
+2334,U10,2026-11-18,Family,social,45
+2335,U10,2026-11-18,Class discussion,academic,35
+2336,U10,2026-11-18,Class discussion,academic,10
+2337,U10,2026-11-19,Teacher / office hours,academic,25
+2338,U10,2026-11-19,Class discussion,academic,10
+2339,U10,2026-11-19,Class discussion,academic,35
+2340,U10,2026-11-19,Lecture,academic,50
+2341,U10,2026-11-20,Group Work,academic,55
+2342,U10,2026-11-20,Class discussion,academic,10
+2343,U10,2026-11-20,Group Work,academic,55
+2344,U10,2026-11-20,Group Work,academic,60
+2345,U10,2026-11-20,Study group,academic,90
+2346,U10,2026-11-20,Lecture,academic,45
+2347,U10,2026-11-20,Friend,social,15
+2348,U10,2026-11-21,Family,social,75
+2349,U10,2026-11-22,Work shift,work,355
+2350,U10,2026-11-22,Party / group hangout,social,245
+2351,U10,2026-11-22,Family,social,90
+2352,U10,2026-11-22,Family,social,70
+2353,U10,2026-11-22,Work shift,work,285
