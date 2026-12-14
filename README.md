@@ -41,6 +41,28 @@ the score to `model.nudge_rule.decide`.
 The v2 data is **synthetic**, generated from known rules. These results show
 performance on simulated unseen users, not real-world predictive validity.
 
+### V2 as the app serves it
+
+`python -m analysis.fatigue_v2_forest` replaced the tree with a random forest
+on the same v1 error. That forest could give a longer day a lower estimate:
+on 119 of the 126 held-out days, adding lecture time in 5-minute steps lowered
+the estimate at some step.
+
+`python -m analysis.fatigue_v2_monotone` fits the model the app serves now. A
+regression is refit on the 294 training days with interaction slopes that
+cannot be negative, and a forest corrects it using only the eight inputs that
+are not about interactions. More interaction time or one more interaction
+never lowers the estimate. On the same 126 held-out days the mean absolute
+error is 1.23 (forest before: 1.49; v1: 3.44).
+[`analysis/v2/monotone_report.md`](analysis/v2/monotone_report.md) has the
+full comparison. The fitted model is `model/fatigue_v2_monotone.joblib`, read
+by `model/fatigue_v2_monotone.py`; copy both, with `model/personality.py`,
+into the app's `model/` folder.
+
+`python -m analysis.personality_check` scores that model with and without the
+introvert/extrovert adjustment in `model/personality.py`
+([evidence](analysis/personality_evidence.md)).
+
 ## Group model v1
 
 `analysis/fatigue_model.py` fits v1: M5 from the team spreadsheet, a linear

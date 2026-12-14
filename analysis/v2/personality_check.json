@@ -1,0 +1,146 @@
+{
+  "published_rate": {
+    "trait_sd": 0.5169082125603864,
+    "per_sd_0_to_10": 0.7340096618357487,
+    "per_sd_1_to_10": 0.6606086956521737,
+    "social_hours_per_day": 5.605333333333333,
+    "points_per_social_hour": 0.11785359698837543
+  },
+  "points_per_social_hour_used": 0.12,
+  "simulated_people": {
+    "U01": "introvert",
+    "U02": "extrovert",
+    "U03": "introvert",
+    "U04": "ambivert",
+    "U05": "introvert",
+    "U06": "introvert",
+    "U07": "ambivert",
+    "U08": "extrovert",
+    "U09": "ambivert",
+    "U10": "introvert"
+  },
+  "simulation_by_personality": [
+    {
+      "personality": "ambivert",
+      "users": 3,
+      "days": 126,
+      "mean_fatigue": 5.619,
+      "social_hours": 2.341,
+      "tired_share": 0.365
+    },
+    {
+      "personality": "extrovert",
+      "users": 2,
+      "days": 84,
+      "mean_fatigue": 3.726,
+      "social_hours": 2.599,
+      "tired_share": 0.06
+    },
+    {
+      "personality": "introvert",
+      "users": 5,
+      "days": 210,
+      "mean_fatigue": 6.648,
+      "social_hours": 2.153,
+      "tired_share": 0.548
+    }
+  ],
+  "introvert_minus_extrovert_gap": {
+    "simulated": 2.9214285714285717,
+    "published_effect_at_typical_social_hours": 0.5516666666666666,
+    "typical_social_hours": 2.298611111111111
+  },
+  "test_all": {
+    "v2": {
+      "mae": 1.2302944736162629,
+      "rmse": 1.5357942202065649,
+      "accuracy": 0.8095238095238095,
+      "caught": 29,
+      "false_alarms": 15,
+      "missed": 9,
+      "tired_days": 38,
+      "days": 126
+    },
+    "v2_plus_personality": {
+      "mae": 1.0916086966177165,
+      "rmse": 1.3816815615295017,
+      "accuracy": 0.8412698412698413,
+      "caught": 29,
+      "false_alarms": 11,
+      "missed": 9,
+      "tired_days": 38,
+      "days": 126
+    }
+  },
+  "test_by_user": {
+    "U02 (extrovert)": {
+      "v2": {
+        "mae": 1.6487124838290026,
+        "rmse": 1.9259532639025114,
+        "accuracy": 0.7380952380952381,
+        "caught": 2,
+        "false_alarms": 11,
+        "missed": 0,
+        "tired_days": 2,
+        "days": 42
+      },
+      "v2_plus_personality": {
+        "mae": 1.3686472036517952,
+        "rmse": 1.6704409016379402,
+        "accuracy": 0.8333333333333334,
+        "caught": 2,
+        "false_alarms": 7,
+        "missed": 0,
+        "tired_days": 2,
+        "days": 42
+      },
+      "mean_adjustment": -0.28738095238095235
+    },
+    "U06 (introvert)": {
+      "v2": {
+        "mae": 1.120364238260665,
+        "rmse": 1.3898795228660192,
+        "accuracy": 0.7857142857142857,
+        "caught": 14,
+        "false_alarms": 0,
+        "missed": 9,
+        "tired_days": 23,
+        "days": 42
+      },
+      "v2_plus_personality": {
+        "mae": 0.9843721874422335,
+        "rmse": 1.225491088872609,
+        "accuracy": 0.7857142857142857,
+        "caught": 14,
+        "false_alarms": 0,
+        "missed": 9,
+        "tired_days": 23,
+        "days": 42
+      },
+      "mean_adjustment": 0.2611904761904761
+    },
+    "U09 (ambivert)": {
+      "v2": {
+        "mae": 0.9218066987591209,
+        "rmse": 1.1978858867357363,
+        "accuracy": 0.9047619047619048,
+        "caught": 13,
+        "false_alarms": 4,
+        "missed": 0,
+        "tired_days": 13,
+        "days": 42
+      },
+      "v2_plus_personality": {
+        "mae": 0.9218066987591209,
+        "rmse": 1.1978858867357363,
+        "accuracy": 0.9047619047619048,
+        "caught": 13,
+        "false_alarms": 4,
+        "missed": 0,
+        "tired_days": 13,
+        "days": 42
+      },
+      "mean_adjustment": 0.0
+    }
+  }
+}
